@@ -1,0 +1,12 @@
+{
+ "type": "floor",
+ "color_error": 0.013,
+ "id": "floor-bedroom",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  256,
+  256
+ ],
+ "colors": 5
+}

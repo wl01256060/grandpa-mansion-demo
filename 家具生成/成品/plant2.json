@@ -1,0 +1,29 @@
+{
+ "type": "big_plant",
+ "body": [
+  143,
+  189
+ ],
+ "target": [
+  140,
+  189
+ ],
+ "pivot": [
+  71,
+  189
+ ],
+ "footprint": [
+  56,
+  31
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "plant2",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  143,
+  195
+ ],
+ "colors": 92
+}

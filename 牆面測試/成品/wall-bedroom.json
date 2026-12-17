@@ -1,0 +1,12 @@
+{
+ "type": "wall",
+ "color_error": 0.026,
+ "id": "wall-bedroom",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  128,
+  224
+ ],
+ "colors": 18
+}

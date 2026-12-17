@@ -1,0 +1,29 @@
+{
+ "type": "h_boxes",
+ "body": [
+  105,
+  110
+ ],
+ "target": [
+  103,
+  110
+ ],
+ "pivot": [
+  52,
+  110
+ ],
+ "footprint": [
+  99,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "h-boxes",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  105,
+  116
+ ],
+ "colors": 62
+}

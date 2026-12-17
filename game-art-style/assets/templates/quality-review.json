@@ -1,0 +1,176 @@
+{
+  "layout_sha256": null,
+  "technical": {
+    "alpha": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "pixel_style": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "tiles": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "atlas": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "asset_completeness": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "overlay": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "collision": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "interaction": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "camera": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "speed": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "timer": {
+      "status": "NOT TESTED",
+      "evidence": null
+    },
+    "architecture_join": {
+      "status": "NOT TESTED",
+      "evidence": null
+    }
+  },
+  "visual": {
+    "interior": [
+      {
+        "criterion": "architecture",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "focal point",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "grouping",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "decor",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "circulation",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      }
+    ],
+    "style": [
+      {
+        "criterion": "pixel clusters",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "outlines",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "projection",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "detail density",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "character consistency",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      }
+    ],
+    "material_light": [
+      {
+        "criterion": "palette",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "material rendering",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "light direction",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "shadows",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      },
+      {
+        "criterion": "depth",
+        "score": null,
+        "evidence": null,
+        "status": "NOT TESTED",
+        "reason": ""
+      }
+    ]
+  },
+  "attempts": {},
+  "scene_rounds": 0,
+  "user_approval": {
+    "approved": false,
+    "evidence": null,
+    "layout_sha256": null,
+    "bundle_sha256": null
+  },
+  "delivery_files": [],
+  "bundle_sha256": null
+}

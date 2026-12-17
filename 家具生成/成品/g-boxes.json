@@ -1,0 +1,29 @@
+{
+ "type": "g_boxes",
+ "body": [
+  106,
+  124
+ ],
+ "target": [
+  106,
+  124
+ ],
+ "pivot": [
+  53,
+  124
+ ],
+ "footprint": [
+  102,
+  32
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-boxes",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  106,
+  130
+ ],
+ "colors": 64
+}

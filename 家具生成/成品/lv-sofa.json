@@ -1,0 +1,29 @@
+{
+ "type": "sofa_back",
+ "body": [
+  230,
+  86
+ ],
+ "target": [
+  216,
+  86
+ ],
+ "pivot": [
+  115,
+  86
+ ],
+ "footprint": [
+  206,
+  44
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-sofa",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  230,
+  92
+ ],
+ "colors": 67
+}

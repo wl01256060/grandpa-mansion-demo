@@ -1,0 +1,29 @@
+{
+ "type": "e_coat",
+ "body": [
+  72,
+  160
+ ],
+ "target": [
+  72,
+  160
+ ],
+ "pivot": [
+  36,
+  160
+ ],
+ "footprint": [
+  35,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e-coat",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  72,
+  166
+ ],
+ "colors": 53
+}

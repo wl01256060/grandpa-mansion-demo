@@ -1,0 +1,2216 @@
+{
+ "說明": "唯一規格來源。單位 px。高度精確；寬度容許 width_tolerance，超出會警告。",
+ "light": "正上方",
+ "width_tolerance": 0.15,
+ "outline_px": 2,
+ "shade_step": 0.06,
+ "line_weight": 1.6,
+ "grid": 64,
+ "types": {
+  "single_bed": {
+   "w": 96,
+   "h": 208,
+   "footprint": [
+    96,
+    160
+   ]
+  },
+  "hospital_bed": {
+   "w": 122,
+   "h": 208,
+   "footprint": [
+    122,
+    160
+   ]
+  },
+  "double_bed": {
+   "w": 160,
+   "h": 208,
+   "footprint": [
+    160,
+    160
+   ]
+  },
+  "luxury_bed": {
+   "w": 192,
+   "h": 224,
+   "footprint": [
+    192,
+    176
+   ]
+  },
+  "bedside": {
+   "w": 58,
+   "h": 88,
+   "footprint": [
+    58,
+    32
+   ]
+  },
+  "wardrobe": {
+   "w": 96,
+   "h": 168,
+   "footprint": [
+    96,
+    48
+   ]
+  },
+  "double_wardrobe": {
+   "w": 128,
+   "h": 168,
+   "footprint": [
+    128,
+    48
+   ]
+  },
+  "vanity": {
+   "w": 96,
+   "h": 144,
+   "footprint": [
+    96,
+    48
+   ]
+  },
+  "drawers": {
+   "w": 96,
+   "h": 112,
+   "footprint": [
+    96,
+    48
+   ]
+  },
+  "monitor": {
+   "w": 58,
+   "h": 128,
+   "footprint": [
+    58,
+    32
+   ]
+  },
+  "iv": {
+   "w": 50,
+   "h": 164,
+   "footprint": [
+    50,
+    32
+   ]
+  },
+  "armchair": {
+   "w": 92,
+   "h": 112,
+   "footprint": [
+    92,
+    64
+   ]
+  },
+  "sofa2": {
+   "w": 128,
+   "h": 96,
+   "footprint": [
+    128,
+    64
+   ]
+  },
+  "sofa3": {
+   "w": 216,
+   "h": 120,
+   "footprint": [
+    216,
+    64
+   ]
+  },
+  "coffee_rect": {
+   "w": 112,
+   "h": 64,
+   "footprint": [
+    112,
+    48
+   ]
+  },
+  "coffee_round": {
+   "w": 64,
+   "h": 64,
+   "footprint": [
+    64,
+    64
+   ]
+  },
+  "tv_stand": {
+   "w": 128,
+   "h": 64,
+   "footprint": [
+    128,
+    48
+   ]
+  },
+  "tv": {
+   "w": 112,
+   "h": 72,
+   "footprint": null
+  },
+  "lamp": {
+   "w": 32,
+   "h": 160,
+   "footprint": [
+    32,
+    32
+   ]
+  },
+  "plant": {
+   "w": 48,
+   "h": 128,
+   "footprint": [
+    48,
+    48
+   ]
+  },
+  "fireplace": {
+   "w": 128,
+   "h": 144,
+   "footprint": [
+    128,
+    32
+   ]
+  },
+  "desk": {
+   "w": 128,
+   "h": 96,
+   "footprint": [
+    128,
+    64
+   ]
+  },
+  "large_desk": {
+   "w": 160,
+   "h": 112,
+   "footprint": [
+    160,
+    80
+   ]
+  },
+  "chair": {
+   "w": 64,
+   "h": 96,
+   "footprint": [
+    64,
+    48
+   ]
+  },
+  "office_chair": {
+   "w": 64,
+   "h": 112,
+   "footprint": [
+    64,
+    64
+   ]
+  },
+  "bookcase": {
+   "w": 112,
+   "h": 176,
+   "footprint": [
+    112,
+    48
+   ]
+  },
+  "dining4": {
+   "w": 128,
+   "h": 112,
+   "footprint": [
+    128,
+    96
+   ]
+  },
+  "dining6": {
+   "w": 192,
+   "h": 112,
+   "footprint": [
+    192,
+    96
+   ]
+  },
+  "dish_cabinet": {
+   "w": 128,
+   "h": 144,
+   "footprint": [
+    128,
+    48
+   ]
+  },
+  "fridge": {
+   "w": 80,
+   "h": 160,
+   "footprint": [
+    80,
+    64
+   ]
+  },
+  "counter": {
+   "w": 64,
+   "h": 96,
+   "footprint": [
+    64,
+    64
+   ]
+  },
+  "stove": {
+   "w": 64,
+   "h": 96,
+   "footprint": [
+    64,
+    64
+   ]
+  },
+  "wall_cupboard": {
+   "w": 64,
+   "h": 64,
+   "footprint": null
+  },
+  "washer": {
+   "w": 64,
+   "h": 96,
+   "footprint": [
+    64,
+    64
+   ]
+  },
+  "toilet": {
+   "w": 48,
+   "h": 96,
+   "footprint": [
+    48,
+    64
+   ]
+  },
+  "sink": {
+   "w": 64,
+   "h": 96,
+   "footprint": [
+    64,
+    48
+   ]
+  },
+  "tub": {
+   "w": 96,
+   "h": 176,
+   "footprint": [
+    96,
+    160
+   ]
+  },
+  "shower": {
+   "w": 96,
+   "h": 192,
+   "footprint": [
+    96,
+    96
+   ]
+  },
+  "adult": {
+   "h": 150,
+   "head": 66,
+   "canvas": [
+    192,
+    192
+   ],
+   "pivot": [
+    96,
+    176
+   ]
+  },
+  "tall": {
+   "h": 160,
+   "head": 70,
+   "canvas": [
+    192,
+    192
+   ],
+   "pivot": [
+    96,
+    176
+   ]
+  },
+  "short": {
+   "h": 136,
+   "head": 60,
+   "canvas": [
+    192,
+    192
+   ],
+   "pivot": [
+    96,
+    176
+   ]
+  },
+  "teen": {
+   "h": 128,
+   "head": 56,
+   "canvas": [
+    192,
+    192
+   ],
+   "pivot": [
+    96,
+    176
+   ]
+  },
+  "child": {
+   "h": 112,
+   "head": 49,
+   "canvas": [
+    192,
+    192
+   ],
+   "pivot": [
+    96,
+    176
+   ]
+  },
+  "big_plant": {
+   "w": 140,
+   "h": 189,
+   "footprint": [
+    56,
+    31
+   ]
+  },
+  "armchair_turned": {
+   "w": 106,
+   "h": 122,
+   "footprint": [
+    92,
+    60
+   ]
+  },
+  "bench": {
+   "w": 128,
+   "h": 36,
+   "footprint": [
+    124,
+    20
+   ]
+  },
+  "wheelchair": {
+   "w": 88,
+   "h": 112,
+   "footprint": [
+    72,
+    40
+   ]
+  },
+  "window": {
+   "w": 104,
+   "h": 116,
+   "footprint": null
+  },
+  "globe": {
+   "w": 60,
+   "h": 104,
+   "footprint": [
+    52,
+    28
+   ]
+  },
+  "fern_stand": {
+   "w": 56,
+   "h": 124,
+   "footprint": [
+    36,
+    28
+   ]
+  },
+  "coffee_low": {
+   "w": 112,
+   "h": 42,
+   "footprint": [
+    108,
+    32
+   ]
+  },
+  "tv_wall": {
+   "w": 160,
+   "h": 92
+  },
+  "tv_console": {
+   "w": 176,
+   "h": 60,
+   "footprint": [
+    168,
+    26
+   ]
+  },
+  "sofa_back": {
+   "w": 216,
+   "h": 100,
+   "footprint": [
+    206,
+    44
+   ]
+  },
+  "lounge_chair": {
+   "w": 116,
+   "h": 136,
+   "footprint": [
+    88,
+    38
+   ]
+  },
+  "sofa_side": {
+   "side_of": "sofa3",
+   "w": 116,
+   "h": 290,
+   "footprint": [
+    112,
+    50
+   ]
+  },
+  "tv_side": {
+   "side_of": "tv_console",
+   "w": 58,
+   "h": 300,
+   "footprint": [
+    55,
+    40
+   ]
+  },
+  "display_cabinet": {
+   "w": 160,
+   "h": 196,
+   "footprint": [
+    130,
+    24
+   ]
+  },
+  "coffee_deep": {
+   "w": 112,
+   "h": 176,
+   "footprint": [
+    104,
+    46
+   ]
+  },
+  "console_long": {
+   "w": 164,
+   "h": 122,
+   "footprint": [
+    156,
+    26
+   ]
+  },
+  "painting_l": {
+   "w": 168,
+   "h": 116,
+   "footprint": null
+  },
+  "window_tall": {
+   "w": 108,
+   "h": 150,
+   "footprint": null
+  },
+  "sconce_l": {
+   "w": 30,
+   "h": 64,
+   "footprint": null
+  },
+  "painting_s": {
+   "w": 108,
+   "h": 70,
+   "footprint": null
+  },
+  "piano_upright": {
+   "w": 140,
+   "h": 140,
+   "footprint": [
+    156,
+    40
+   ]
+  },
+  "radiogram": {
+   "w": 106,
+   "h": 100,
+   "footprint": [
+    108,
+    28
+   ]
+  },
+  "vase_table": {
+   "w": 52,
+   "h": 92,
+   "footprint": [
+    52,
+    24
+   ]
+  },
+  "home_bar": {
+   "w": 110,
+   "h": 132,
+   "footprint": [
+    124,
+    30
+   ]
+  },
+  "massage_chair": {
+   "w": 96,
+   "h": 118,
+   "footprint": [
+    86,
+    40
+   ]
+  },
+  "piano_bench": {
+   "w": 60,
+   "h": 42,
+   "footprint": [
+    56,
+    22
+   ]
+  },
+  "floor_lamp": {
+   "w": 46,
+   "h": 156,
+   "footprint": [
+    34,
+    18
+   ]
+  },
+  "mahjong_table": {
+   "w": 146,
+   "h": 122,
+   "footprint": [
+    144,
+    54
+   ]
+  },
+  "aquarium": {
+   "w": 114,
+   "h": 124,
+   "footprint": [
+    106,
+    36
+   ]
+  },
+  "cat_bed": {
+   "w": 74,
+   "h": 52,
+   "footprint": [
+    66,
+    28
+   ]
+  },
+  "trunk": {
+   "w": 100,
+   "h": 64,
+   "footprint": [
+    94,
+    32
+   ]
+  },
+  "tall_plant": {
+   "w": 94,
+   "h": 180,
+   "footprint": [
+    60,
+    30
+   ]
+  },
+  "ottoman": {
+   "w": 56,
+   "h": 44,
+   "footprint": [
+    52,
+    24
+   ]
+  },
+  "gift_pile": {
+   "w": 112,
+   "h": 66,
+   "footprint": [
+    104,
+    32
+   ]
+  },
+  "rug_living": {
+   "w": 412,
+   "h": 296,
+   "footprint": null
+  },
+  "bin": {
+   "w": 48,
+   "h": 60,
+   "footprint": [
+    40,
+    20
+   ]
+  },
+  "prop_xs": {
+   "h": 16,
+   "fit": "longest"
+  },
+  "prop_s": {
+   "h": 28,
+   "fit": "longest"
+  },
+  "prop_m": {
+   "h": 40,
+   "fit": "longest"
+  },
+  "prop_l": {
+   "h": 56,
+   "fit": "longest"
+  },
+  "k_fridge": {
+   "w": 100,
+   "h": 180,
+   "footprint": [
+    96,
+    40
+   ]
+  },
+  "k_pantry": {
+   "w": 82,
+   "h": 184,
+   "footprint": [
+    80,
+    36
+   ]
+  },
+  "k_sink": {
+   "w": 170,
+   "h": 112,
+   "footprint": [
+    170,
+    40
+   ]
+  },
+  "k_stove": {
+   "w": 140,
+   "h": 112,
+   "footprint": [
+    140,
+    40
+   ]
+  },
+  "k_counter": {
+   "w": 108,
+   "h": 104,
+   "footprint": [
+    108,
+    40
+   ]
+  },
+  "k_dishcab": {
+   "w": 156,
+   "h": 210,
+   "footprint": [
+    164,
+    36
+   ]
+  },
+  "k_hood": {
+   "w": 104,
+   "h": 84,
+   "footprint": null
+  },
+  "k_spice": {
+   "w": 90,
+   "h": 66,
+   "footprint": null
+  },
+  "k_island": {
+   "w": 280,
+   "h": 130,
+   "footprint": [
+    276,
+    70
+   ]
+  },
+  "k_stool": {
+   "w": 50,
+   "h": 78,
+   "footprint": [
+    40,
+    18
+   ]
+  },
+  "k_table": {
+   "w": 134,
+   "h": 124,
+   "footprint": [
+    132,
+    50
+   ]
+  },
+  "k_chair": {
+   "w": 54,
+   "h": 104,
+   "footprint": [
+    50,
+    22
+   ]
+  },
+  "k_chairb": {
+   "w": 54,
+   "h": 96,
+   "footprint": [
+    50,
+    22
+   ]
+  },
+  "k_ricejar": {
+   "w": 56,
+   "h": 62,
+   "footprint": [
+    52,
+    24
+   ]
+  },
+  "k_teacart": {
+   "w": 110,
+   "h": 92,
+   "footprint": [
+    104,
+    30
+   ]
+  },
+  "k_recycle": {
+   "w": 92,
+   "h": 70,
+   "footprint": [
+    92,
+    26
+   ]
+  },
+  "k_dispenser": {
+   "w": 52,
+   "h": 140,
+   "footprint": [
+    56,
+    26
+   ]
+  },
+  "k_window": {
+   "w": 200,
+   "h": 128,
+   "footprint": null
+  },
+  "s_bookcase": {
+   "w": 186,
+   "h": 220,
+   "footprint": [
+    180,
+    36
+   ]
+  },
+  "s_scrolljar": {
+   "w": 52,
+   "h": 124,
+   "footprint": [
+    48,
+    24
+   ]
+  },
+  "s_window": {
+   "w": 100,
+   "h": 118,
+   "footprint": null
+  },
+  "s_sconce": {
+   "w": 30,
+   "h": 64,
+   "footprint": null
+  },
+  "s_scroll": {
+   "w": 160,
+   "h": 80,
+   "footprint": null
+  },
+  "s_glasscase": {
+   "w": 170,
+   "h": 220,
+   "footprint": [
+    164,
+    36
+   ]
+  },
+  "s_safe": {
+   "w": 70,
+   "h": 96,
+   "footprint": [
+    66,
+    30
+   ]
+  },
+  "s_bosschair": {
+   "w": 88,
+   "h": 142,
+   "footprint": [
+    84,
+    30
+   ]
+  },
+  "s_desk": {
+   "w": 256,
+   "h": 132,
+   "footprint": [
+    250,
+    52
+   ]
+  },
+  "s_guestchair": {
+   "w": 62,
+   "h": 86,
+   "footprint": [
+    54,
+    22
+   ]
+  },
+  "s_chess": {
+   "w": 126,
+   "h": 122,
+   "footprint": [
+    124,
+    40
+   ]
+  },
+  "s_stool": {
+   "w": 46,
+   "h": 48,
+   "footprint": [
+    40,
+    18
+   ]
+  },
+  "s_filecab": {
+   "w": 58,
+   "h": 162,
+   "footprint": [
+    64,
+    28
+   ]
+  },
+  "s_birdcage": {
+   "w": 62,
+   "h": 160,
+   "footprint": [
+    40,
+    18
+   ]
+  },
+  "s_readchair": {
+   "w": 108,
+   "h": 118,
+   "footprint": [
+    92,
+    36
+   ]
+  },
+  "s_sidetable": {
+   "w": 56,
+   "h": 78,
+   "footprint": [
+    50,
+    22
+   ]
+  },
+  "s_lamp": {
+   "w": 44,
+   "h": 150,
+   "footprint": [
+    34,
+    18
+   ]
+  },
+  "s_plant": {
+   "w": 86,
+   "h": 132,
+   "footprint": [
+    60,
+    28
+   ]
+  },
+  "s_bin": {
+   "w": 72,
+   "h": 58,
+   "footprint": [
+    64,
+    22
+   ]
+  },
+  "s_books": {
+   "w": 88,
+   "h": 64,
+   "footprint": [
+    80,
+    24
+   ]
+  },
+  "g_curio": {
+   "w": 140,
+   "h": 200,
+   "footprint": [
+    136,
+    36
+   ]
+  },
+  "g_jewel": {
+   "w": 106,
+   "h": 134,
+   "footprint": [
+    100,
+    30
+   ]
+  },
+  "g_moneychest": {
+   "w": 106,
+   "h": 86,
+   "footprint": [
+    102,
+    30
+   ]
+  },
+  "g_planchest": {
+   "w": 120,
+   "h": 104,
+   "footprint": [
+    116,
+    32
+   ]
+  },
+  "g_shelf": {
+   "w": 100,
+   "h": 170,
+   "footprint": [
+    96,
+    30
+   ]
+  },
+  "g_sheeted": {
+   "w": 252,
+   "h": 112,
+   "footprint": [
+    240,
+    44
+   ]
+  },
+  "g_frames": {
+   "w": 150,
+   "h": 110,
+   "footprint": [
+    140,
+    30
+   ]
+  },
+  "g_model": {
+   "w": 130,
+   "h": 100,
+   "footprint": [
+    126,
+    36
+   ]
+  },
+  "g_camphor": {
+   "w": 140,
+   "h": 80,
+   "footprint": [
+    136,
+    36
+   ]
+  },
+  "g_hamper": {
+   "w": 110,
+   "h": 78,
+   "footprint": [
+    104,
+    32
+   ]
+  },
+  "g_boxes": {
+   "w": 106,
+   "h": 124,
+   "footprint": [
+    102,
+    32
+   ]
+  },
+  "g_canes": {
+   "w": 42,
+   "h": 104,
+   "footprint": [
+    38,
+    18
+   ]
+  },
+  "g_lamp": {
+   "w": 32,
+   "h": 64,
+   "footprint": null
+  },
+  "g_painting": {
+   "w": 110,
+   "h": 76,
+   "footprint": null
+  },
+  "g_wardrobe": {
+   "w": 68,
+   "h": 240,
+   "footprint": [
+    64,
+    140
+   ]
+  },
+  "g_horse": {
+   "w": 120,
+   "h": 100,
+   "footprint": [
+    104,
+    28
+   ]
+  },
+  "g_jars": {
+   "w": 102,
+   "h": 90,
+   "footprint": [
+    96,
+    32
+   ]
+  },
+  "g_crates": {
+   "w": 98,
+   "h": 110,
+   "footprint": [
+    94,
+    34
+   ]
+  },
+  "g_rugs": {
+   "w": 64,
+   "h": 140,
+   "footprint": [
+    50,
+    24
+   ]
+  },
+  "h_curio": {
+   "w": 171,
+   "h": 200,
+   "footprint": [
+    167,
+    36
+   ]
+  },
+  "h_jewel": {
+   "w": 103,
+   "h": 150,
+   "footprint": [
+    99,
+    30
+   ]
+  },
+  "h_chest": {
+   "w": 111,
+   "h": 90,
+   "footprint": [
+    106,
+    32
+   ]
+  },
+  "h_plan": {
+   "w": 115,
+   "h": 110,
+   "footprint": [
+    111,
+    32
+   ]
+  },
+  "h_shelf": {
+   "w": 115,
+   "h": 180,
+   "footprint": [
+    111,
+    30
+   ]
+  },
+  "h_wardrobe": {
+   "w": 70,
+   "h": 320,
+   "footprint": [
+    64,
+    130
+   ]
+  },
+  "h_rugs": {
+   "w": 59,
+   "h": 150,
+   "footprint": [
+    55,
+    24
+   ]
+  },
+  "h_jars": {
+   "w": 79,
+   "h": 100,
+   "footprint": [
+    75,
+    32
+   ]
+  },
+  "h_canes": {
+   "w": 31,
+   "h": 110,
+   "footprint": [
+    27,
+    18
+   ]
+  },
+  "h_horse": {
+   "w": 132,
+   "h": 105,
+   "footprint": [
+    120,
+    26
+   ]
+  },
+  "h_crates": {
+   "w": 123,
+   "h": 115,
+   "footprint": [
+    119,
+    40
+   ]
+  },
+  "h_camphor": {
+   "w": 144,
+   "h": 110,
+   "footprint": [
+    140,
+    40
+   ]
+  },
+  "h_model": {
+   "w": 195,
+   "h": 150,
+   "footprint": [
+    180,
+    40
+   ]
+  },
+  "h_hamper": {
+   "w": 65,
+   "h": 100,
+   "footprint": [
+    61,
+    34
+   ]
+  },
+  "h_boxes": {
+   "w": 103,
+   "h": 110,
+   "footprint": [
+    99,
+    36
+   ]
+  },
+  "h_frames": {
+   "w": 130,
+   "h": 140,
+   "footprint": [
+    120,
+    26
+   ]
+  },
+  "h_chair": {
+   "w": 88,
+   "h": 130,
+   "footprint": [
+    80,
+    50
+   ]
+  },
+  "h_table": {
+   "w": 73,
+   "h": 110,
+   "footprint": [
+    69,
+    40
+   ]
+  },
+  "h_lamp": {
+   "w": 61,
+   "h": 60,
+   "footprint": null
+  },
+  "h_painting": {
+   "w": 169,
+   "h": 100,
+   "footprint": null
+  },
+  "aquarium_side": {
+   "side_of": "aquarium",
+   "w": 46,
+   "h": 200,
+   "footprint": [
+    42,
+    150
+   ]
+  },
+  "e_vase": {
+   "w": 70,
+   "h": 150,
+   "footprint": [
+    56,
+    40
+   ]
+  },
+  "e_demilune": {
+   "w": 119,
+   "h": 120,
+   "footprint": [
+    111,
+    40
+   ]
+  },
+  "e_screen": {
+   "w": 220,
+   "h": 170,
+   "footprint": [
+    210,
+    36
+   ]
+  },
+  "e_toad": {
+   "w": 90,
+   "h": 120,
+   "footprint": [
+    80,
+    44
+   ]
+  },
+  "e_bonsai": {
+   "w": 120,
+   "h": 120,
+   "footprint": [
+    100,
+    40
+   ]
+  },
+  "e_lilies": {
+   "w": 76,
+   "h": 150,
+   "footprint": [
+    47,
+    40
+   ]
+  },
+  "e_moneytree": {
+   "w": 107,
+   "h": 170,
+   "footprint": [
+    66,
+    40
+   ]
+  },
+  "e_ship": {
+   "w": 150,
+   "h": 150,
+   "footprint": [
+    130,
+    44
+   ]
+  },
+  "e_shoecab": {
+   "w": 42,
+   "h": 170,
+   "footprint": [
+    39,
+    150
+   ]
+  },
+  "e_coat": {
+   "w": 72,
+   "h": 160,
+   "footprint": [
+    35,
+    30
+   ]
+  },
+  "e_mail": {
+   "w": 70,
+   "h": 100,
+   "footprint": [
+    60,
+    30
+   ]
+  },
+  "e_photo": {
+   "w": 180,
+   "h": 110
+  },
+  "e_photowall": {
+   "w": 130,
+   "h": 110
+  },
+  "e_sconce": {
+   "w": 56,
+   "h": 62
+  },
+  "e_runner": {
+   "w": 1900,
+   "h": 90
+  },
+  "e_medallion": {
+   "w": 180,
+   "h": 120
+  },
+  "e_mat": {
+   "w": 160,
+   "h": 40
+  },
+  "e_door": {
+   "w": 171,
+   "h": 120
+  },
+  "door_frame": {
+   "w": 168,
+   "h": 200
+  },
+  "s2_bookwall": {
+   "w": 300,
+   "h": 210,
+   "footprint": [
+    296,
+    36
+   ]
+  },
+  "s2_credenza": {
+   "w": 234,
+   "h": 118,
+   "footprint": [
+    229,
+    34
+   ]
+  },
+  "s2_trophy": {
+   "w": 116,
+   "h": 210,
+   "footprint": [
+    112,
+    36
+   ]
+  },
+  "s2_safecab": {
+   "w": 120,
+   "h": 180,
+   "footprint": [
+    116,
+    36
+   ]
+  },
+  "s2_desk": {
+   "w": 290,
+   "h": 150,
+   "footprint": [
+    284,
+    56
+   ]
+  },
+  "s2_bosschair": {
+   "w": 96,
+   "h": 144,
+   "footprint": [
+    88,
+    30
+   ]
+  },
+  "s2_guestchair": {
+   "w": 76,
+   "h": 112,
+   "footprint": [
+    66,
+    24
+   ]
+  },
+  "s2_chess": {
+   "w": 102,
+   "h": 104,
+   "footprint": [
+    99,
+    40
+   ]
+  },
+  "s2_drum": {
+   "w": 46,
+   "h": 58,
+   "footprint": [
+    42,
+    20
+   ]
+  },
+  "s2_birdcage": {
+   "w": 82,
+   "h": 190,
+   "footprint": [
+    44,
+    20
+   ]
+  },
+  "s2_secretary_side": {
+   "w": 70,
+   "h": 210,
+   "footprint": [
+    66,
+    140
+   ]
+  },
+  "s2_chaise_side": {
+   "w": 90,
+   "h": 240,
+   "footprint": [
+    82,
+    170
+   ]
+  },
+  "s2_humidor": {
+   "w": 76,
+   "h": 112,
+   "footprint": [
+    70,
+    26
+   ]
+  },
+  "s2_cranelamp": {
+   "w": 60,
+   "h": 170,
+   "footprint": [
+    34,
+    18
+   ]
+  },
+  "s2_plant": {
+   "w": 96,
+   "h": 156,
+   "footprint": [
+    62,
+    30
+   ]
+  },
+  "s2_bin": {
+   "w": 40,
+   "h": 56,
+   "footprint": [
+    35,
+    20
+   ]
+  },
+  "s2_ledgers": {
+   "w": 77,
+   "h": 64,
+   "footprint": [
+    71,
+    24
+   ]
+  },
+  "s2_rug": {
+   "w": 420,
+   "h": 220,
+   "footprint": null
+  },
+  "s2_window": {
+   "w": 150,
+   "h": 150,
+   "footprint": null
+  },
+  "s2_sconce": {
+   "w": 72,
+   "h": 66,
+   "footprint": null
+  },
+  "s2_horses": {
+   "w": 200,
+   "h": 88,
+   "footprint": null
+  },
+  "kt2_fridge": {
+   "w": 130,
+   "h": 200,
+   "footprint": [
+    126,
+    40
+   ]
+  },
+  "kt2_sink": {
+   "w": 330,
+   "h": 120,
+   "footprint": [
+    326,
+    40
+   ]
+  },
+  "kt2_stove": {
+   "w": 140,
+   "h": 120,
+   "footprint": [
+    138,
+    40
+   ]
+  },
+  "kt2_hood": {
+   "w": 128,
+   "h": 124,
+   "footprint": null
+  },
+  "kt2_shelves": {
+   "w": 130,
+   "h": 96,
+   "footprint": null
+  },
+  "kt2_window": {
+   "w": 180,
+   "h": 124,
+   "footprint": null
+  },
+  "kt2_clock": {
+   "w": 44,
+   "h": 44,
+   "footprint": null
+  },
+  "kt2_hutch": {
+   "w": 124,
+   "h": 216,
+   "footprint": [
+    120,
+    36
+   ]
+  },
+  "kt2_pantry_side": {
+   "w": 64,
+   "h": 280,
+   "footprint": [
+    60,
+    140
+   ]
+  },
+  "kt2_island": {
+   "w": 246,
+   "h": 140,
+   "footprint": [
+    238,
+    70
+   ]
+  },
+  "kt2_stool": {
+   "w": 58,
+   "h": 96,
+   "footprint": [
+    44,
+    18
+   ]
+  },
+  "kt2_rug": {
+   "w": 380,
+   "h": 44,
+   "footprint": null
+  },
+  "kt2_trolley": {
+   "w": 124,
+   "h": 114,
+   "footprint": [
+    116,
+    30
+   ]
+  },
+  "kt2_rack_side": {
+   "w": 48,
+   "h": 290,
+   "footprint": [
+    45,
+    140
+   ]
+  },
+  "kt2_table": {
+   "w": 217,
+   "h": 150,
+   "footprint": [
+    214,
+    70
+   ]
+  },
+  "kt2_chairback": {
+   "w": 72,
+   "h": 118,
+   "footprint": [
+    56,
+    24
+   ]
+  },
+  "kt2_chairside": {
+   "w": 74,
+   "h": 118,
+   "footprint": [
+    56,
+    24
+   ]
+  },
+  "kt2_baskets": {
+   "w": 150,
+   "h": 112,
+   "footprint": [
+    140,
+    40
+   ]
+  },
+  "kt2_bin": {
+   "w": 56,
+   "h": 92,
+   "footprint": [
+    50,
+    22
+   ]
+  },
+  "kt2_window2": {
+   "w": 150,
+   "h": 104,
+   "footprint": null
+  },
+  "kt2_chairfront": {
+   "w": 72,
+   "h": 118,
+   "footprint": [
+    56,
+    24
+   ]
+  },
+  "kt2_crocks": {
+   "w": 102,
+   "h": 100,
+   "footprint": [
+    94,
+    40
+   ]
+  },
+  "kt2_watertable": {
+   "w": 90,
+   "h": 130,
+   "footprint": [
+    70,
+    30
+   ]
+  },
+  "lv2_piano": {
+   "w": 118,
+   "h": 140,
+   "footprint": [
+    115,
+    40
+   ]
+  },
+  "lv2_bench": {
+   "w": 90,
+   "h": 52,
+   "footprint": [
+    86,
+    24
+   ]
+  },
+  "lv2_console": {
+   "w": 330,
+   "h": 120,
+   "footprint": [
+    326,
+    36
+   ]
+  },
+  "lv2_painting": {
+   "w": 190,
+   "h": 104,
+   "footprint": null
+  },
+  "lv2_window": {
+   "w": 104,
+   "h": 150,
+   "footprint": null
+  },
+  "lv2_sconce": {
+   "w": 50,
+   "h": 56,
+   "footprint": null
+  },
+  "lv2_award": {
+   "w": 52,
+   "h": 60,
+   "footprint": null
+  },
+  "lv2_aquarium": {
+   "w": 136,
+   "h": 150,
+   "footprint": [
+    132,
+    36
+   ]
+  },
+  "lv2_sofa": {
+   "w": 330,
+   "h": 130,
+   "footprint": [
+    320,
+    60
+   ]
+  },
+  "lv2_coffee": {
+   "w": 220,
+   "h": 86,
+   "footprint": [
+    214,
+    50
+   ]
+  },
+  "lv2_rug": {
+   "w": 500,
+   "h": 226,
+   "footprint": null
+  },
+  "lv2_armchair_side": {
+   "w": 90,
+   "h": 140,
+   "footprint": [
+    80,
+    70
+   ]
+  },
+  "lv2_mahjong": {
+   "w": 250,
+   "h": 220,
+   "footprint": [
+    220,
+    90
+   ]
+  },
+  "lv2_massage": {
+   "w": 97,
+   "h": 160,
+   "footprint": [
+    82,
+    60
+   ]
+  },
+  "lv2_lamp": {
+   "w": 66,
+   "h": 200,
+   "footprint": [
+    30,
+    16
+   ]
+  },
+  "lv2_palm": {
+   "w": 120,
+   "h": 190,
+   "footprint": [
+    60,
+    30
+   ]
+  },
+  "lv2_sidetable": {
+   "w": 76,
+   "h": 150,
+   "footprint": [
+    50,
+    30
+   ]
+  },
+  "lv2_catbed": {
+   "w": 186,
+   "h": 80,
+   "footprint": [
+    112,
+    30
+   ]
+  },
+  "lv2_gifts": {
+   "w": 160,
+   "h": 92,
+   "footprint": [
+    150,
+    40
+   ]
+  },
+  "e2_console": {
+   "w": 160,
+   "h": 120,
+   "footprint": [
+    150,
+    36
+   ]
+  },
+  "e2_bench": {
+   "w": 193,
+   "h": 84,
+   "footprint": [
+    179,
+    36
+   ]
+  },
+  "e2_cloisonne": {
+   "w": 49,
+   "h": 160,
+   "footprint": [
+    38,
+    36
+   ]
+  },
+  "e2_jade": {
+   "w": 51,
+   "h": 150,
+   "footprint": [
+    36,
+    36
+   ]
+  },
+  "e2_ding": {
+   "w": 90,
+   "h": 110,
+   "footprint": [
+    70,
+    36
+   ]
+  },
+  "e2_lotus": {
+   "w": 110,
+   "h": 90,
+   "footprint": [
+    96,
+    36
+   ]
+  },
+  "e2_bamboo": {
+   "w": 62,
+   "h": 170,
+   "footprint": [
+    34,
+    36
+   ]
+  },
+  "e2_crane": {
+   "w": 150,
+   "h": 100,
+   "footprint": null
+  },
+  "e2_mirror": {
+   "w": 90,
+   "h": 100,
+   "footprint": null
+  },
+  "e2_lantern": {
+   "w": 40,
+   "h": 70,
+   "footprint": null
+  },
+  "e2_lacquer": {
+   "w": 150,
+   "h": 110,
+   "footprint": [
+    140,
+    36
+   ]
+  }
+ },
+ "wall": {
+  "size": [
+   128,
+   224
+  ],
+  "bands": {
+   "頂飾": 16,
+   "牆面": 144,
+   "護牆板": 52,
+   "踢腳": 12
+  }
+ },
+ "floor": {
+  "size": 128,
+  "說明": "128x128，切成 4 片 64x64 地磚"
+ },
+ "prompt": {
+  "sprite": "Exactly ONE isolated object, centered, fully inside the frame with generous margin, filling about 70% of the canvas. Solid flat pure magenta #FF00FF background. No floor, no shadow, nothing else.",
+  "character": "Portrait image. Full body from hair to shoes, standing upright facing the viewer, feet together on the same level, arms relaxed at the sides, empty hands, chibi proportions: total height is 2.2 times the head height.",
+  "wall": "Portrait full-bleed flat front elevation of one interior wall section, left-right symmetric, filling the whole image edge to edge: crown trim at the top (7% of height), plain wall surface (64%), wood wainscot panel (23%), baseboard at the bottom (6%). All band edges perfectly horizontal. No furniture, window, floor or perspective.",
+  "floor": "Square full-bleed seen straight from above, filling the whole image edge to edge with flat, evenly lit, low-contrast flooring. No border, object, shadow, vignette or perspective.",
+  "style": "Use the attached image only as the style reference; do not copy its objects, pillows or plants. Style: match the attached reference image exactly - retro luxury pixel art with soft shading built from visible stepped pixel clusters (neither smooth airbrushed gradients nor harsh two-tone bands), fine material texture, bold near-black outlines as thick as in the reference image, {room}. Never use red or wine as a large area on anything. Front-facing orthographic 3/4 top-down view: top surface and front face visible, all horizontal lines level. Parallel projection with NO perspective and no vanishing point: the top surface is a flat rectangle exactly as wide as the front face, its back edge the same width as its front edge, and the left and right sides go straight up and down, never leaning inward.",
+  "identity": "Two images are attached. IMAGE 1 (two small pixel characters on flat magenta) is the style and proportion standard: match its pixel size, outline thickness, large head, short legs, eye style and shading exactly. IMAGE 2 (detailed character art) defines who the person is: keep the same face, hairstyle, outfit and colors, but simplify them to the level of detail of IMAGE 1, and ignore its pose, body proportions, held items, text and background. Redraw IMAGE 2 as a character from the world of IMAGE 1. Retro pixel art with large clean flat color clusters, bold near-black outlines, 3 to 5 tones per material. Eye-level front view, no perspective.",
+  "ortho": "This piece stands sideways. Use exactly the same camera as the second attached image (sideways furniture from this same game: left, a TV cabinet against the left wall facing right; middle, a coffee table whose long side runs into the depth of the room; right, a sofa against the right wall facing left): seen from above at three-quarter top-down, the long top surface is the upper part of the sprite running up into the depth of the room, the narrow end that faces the viewer is at the bottom, and the side that faces into the room shows only as a thin edge. Parallel projection with NO perspective: the far end of the top surface is exactly as wide as the near end, and its long edges stay parallel, never narrowing toward the back. Copy only the camera angle, not those objects.",
+  "view": {
+   "right": "Turn the character into exact PROFILE, facing RIGHT: one eye, one ear and one arm visible, shoes pointing right.",
+   "back": "Turn the character so we see it from directly BEHIND: no face visible, back of the hair and clothes, shoe heels."
+  },
+  "view_identity": "Two images are attached. IMAGE 1 is this same character from the front: keep its pixel size, outline thickness, head and body size, hair, outfit, EXACT colors and shading. Every garment keeps the same base tone as in IMAGE 1, flat and clean, no mottling. IMAGE 2 only shows how another sprite of the same game looks from the front, the side and the back. Eye-level view, no perspective.",
+  "style_character": "Use the attached image only as the style reference: match its pixel size, outline thickness, head-to-body ratio, eye style and shading exactly, but design a new person; do not copy its hair, face or clothes. Retro pixel art with large clean flat color clusters, bold near-black outlines, 3 to 5 tones per material, muted colors. Same eye-level front view as the reference, no perspective.",
+  "light_character": "Light comes from directly above: top of the hair and shoulders lightest, under the chin and between the legs darkest, left and right sides equally lit.",
+  "light": "Light comes from directly above: top surfaces lightest, front faces mid-tone, undersides and recesses darkest, left and right sides equally lit.",
+  "avoid": "Do not include text, labels, size notes, checkmarks, multiple views, catalog sheets, room scenes, borders, hard posterized bands, dithering, noise, glow, or magenta on the object.",
+  "walk_shape": "Portrait image. Full body from hair to shoes, the same chibi proportions, the same head size and the same overall height as IMAGE 1.",
+  "walk_identity": "One image is attached. IMAGE 1 is this same character in the same view, standing still. Redraw it in a walking pose: keep its pixel size, outline thickness, head size, face, the EXACT same facial expression with the eyes drawn OPEN exactly as in IMAGE 1 (never closed, never curved smiling lines), hair, outfit, EXACT colors and shading, and keep the head, hair and upper body at the same position and size; only the legs, feet and arms move. Every garment keeps the same base tone as in IMAGE 1, flat and clean, no mottling. Eye-level view, no perspective.",
+  "walk": {
+   "front": {
+    "1": "Walking toward the viewer, mid-stride: the character's RIGHT foot (on the LEFT side of the image) steps forward and sits slightly lower, the other foot is behind and slightly higher; the arms swing a little opposite to the legs (the arm on the right side of the image swings forward). Both feet stay on the ground. Her long hair swings a little toward the LEFT side of the image, the tips on that side lifted outward.",
+    "2": "Walking toward the viewer, mid-stride: the character's LEFT foot (on the RIGHT side of the image) steps forward and sits slightly lower, the other foot is behind and slightly higher; the arms swing a little opposite to the legs (the arm on the left side of the image swings forward). Both feet stay on the ground. Her long hair swings a little toward the RIGHT side of the image, the tips on that side lifted outward.",
+    "p": "Walking toward the viewer, passing pose: both feet close together under the body, one knee slightly bent with that heel just lifted, body at its highest point, arms close to the sides. Her long hair bounces: the tips on both sides lifted and flared outward a little."
+   },
+   "back": {
+    "1": "Walking away from the viewer, seen from directly behind, mid-stride: the foot on the RIGHT side of the image steps forward (slightly higher), the foot on the LEFT side of the image is behind (slightly lower) showing the shoe heel; the arms swing a little opposite to the legs. Her long hair swings a little toward the LEFT side of the image, the tips on that side lifted outward.",
+    "2": "Walking away from the viewer, seen from directly behind, mid-stride: the foot on the LEFT side of the image steps forward (slightly higher), the foot on the RIGHT side of the image is behind (slightly lower) showing the shoe heel; the arms swing a little opposite to the legs. Her long hair swings a little toward the RIGHT side of the image, the tips on that side lifted outward.",
+    "p": "Walking away from the viewer, seen from directly behind, passing pose: both feet close together under the body, one heel just lifted, body at its highest point, arms close to the sides. Her long hair bounces: the tips lifted and flared outward a little on both sides."
+   },
+   "right": {
+    "1": "Walking to the RIGHT in exact profile, mid-stride: the near leg (closer to the viewer) reaches forward with the heel down, the far leg is behind pushing off with its toes; the near arm swings back and the far arm swings forward. Her long hair flows BACKWARD (to the left of the image) with the walking motion, the lower tips lifted and trailing behind her back.",
+    "2": "Walking to the RIGHT in exact profile, mid-stride: the far leg reaches forward with the heel down, the near leg (closer to the viewer) is behind pushing off with its toes; the near arm swings forward. Her long hair flows BACKWARD (to the left of the image), the tips trailing behind her and curling up a little higher than in a standing pose.",
+    "p": "Walking to the RIGHT in exact profile, passing pose: the legs are together under the body, the far leg is straight bearing the weight and the near leg passes it with the knee slightly bent and the foot just lifted, body at its highest point, arms close to the sides. Her long hair flows BACKWARD (to the left of the image), bouncing, the tips lifted behind her back."
+   }
+  },
+  "edit_identity": "One image is attached. IMAGE 1 is this same character. Redraw IMAGE 1 exactly: the same pose, view, pixel size, outline thickness, head size, body proportions, hair, outfit, EXACT colors and shading, at the same position and size. Change ONLY what the line above this paragraph describes, nothing else."
+ },
+ "rooms": {
+  "bedroom": {
+   "name": "病房",
+   "colors": "muted dark walnut, aged brass, blue-gray fabric and ivory"
+  },
+  "living": {
+   "name": "客廳",
+   "colors": "bright and fresh: warm honey walnut, ivory, muted dusty teal fabric, charcoal accents and brass"
+  },
+  "kitchen": {
+   "name": "廚房",
+   "colors": "bright and airy: soft sage green cabinets with brass handles, white marble tops, cream and white subway tile, light honey wood, small copper accents"
+  },
+  "study": {
+   "name": "書房",
+   "colors": "calm and stately but not gloomy: deep walnut wood, aged brass, caramel brown leather, deep forest green velvet, ivory paper accents"
+  },
+  "storage": {
+   "name": "儲藏室",
+   "colors": "an orderly old mansion storeroom for valuables: aged teak and camphor wood, kraft paper, off-white dust sheets, muted grey-blue walls, accents of aged brass, jade green and blue-and-white porcelain; dusty but not shabby"
+  },
+  "hall": {
+   "name": "前廳走廊",
+   "colors": "a stately gallery hallway: warm greige marble floor with small black diamond insets, warm taupe damask wallpaper above dark walnut wainscoting, aged brass, celadon and blue-and-white porcelain, deep green plants; no large red areas"
+  },
+  "entry": {
+   "name": "豪宅入口",
+   "colors": "a grand foyer matching the hallway: warm greige marble floor, a brass compass-star medallion inlaid in the floor, dark walnut, aged brass, deep green plants; no large red areas"
+  }
+ },
+ "characters": {
+  "jiahao": {
+   "name": "王家豪",
+   "type": "adult",
+   "exclude": [
+    "pink",
+    "violet",
+    "mauve",
+    "night"
+   ],
+   "desc": "a 60-year-old man with swept-back dark brown hair and broad silver-white streaks at the temples, black rectangular glasses, worried raised eyebrows and a forced polite smile, charcoal gray suit jacket with a small gold lapel pin, white shirt, dark wine-red tie, white gloves on both hands, charcoal trousers, black leather shoes"
+  },
+  "meiling": {
+   "name": "王美玲",
+   "type": "adult",
+   "exclude": [
+    "pink"
+   ],
+   "desc": "a stern 57-year-old woman with voluminous wavy shoulder-length brown hair, wine-red framed glasses pushed up on top of her head, gold hoop earrings, frowning skeptical expression, cream shirt with rolled sleeves under a wine-red multi-pocket vest, a purple crossbody bag at her hip with white paper receipts sticking out, gray cropped trousers, white and coral sneakers"
+  },
+  "qiqi": {
+   "name": "王琪琪",
+   "type": "adult",
+   "bg": "green",
+   "exclude": [],
+   "desc": "a cheerful 26-year-old woman with very long wavy hair fading from purple at the roots to pink at the tips, a white bunny hair clip, both eyes open with a big smile, cropped light pink bomber jacket, pink track pants with a few simple colored patches and no readable letters, small pink crossbody bag, chunky white sneakers"
+  },
+  "guanyu": {
+   "name": "王冠宇",
+   "type": "adult",
+   "exclude": [
+    "pink"
+   ],
+   "desc": "a confident 29-year-old man with tousled medium-brown hair, smug toothy grin, white wireless earbuds, cream hoodie under an open charcoal blazer, two or three colorful lanyard badges on his chest (orange, purple, blue) with no readable letters, brown backpack straps, dark trousers with rolled cuffs, chunky white and purple sneakers"
+  },
+  "anran": {
+   "name": "王安然",
+   "type": "adult",
+   "exclude": [
+    "pink",
+    "violet"
+   ],
+   "desc": "a calm 24-year-old woman with brown hair in a low side ponytail over her shoulder, gentle salesperson smile, black suit jacket and black trousers, a bright yellow tape measure draped around her neck, a white lily pinned on her chest, small white name tag with no readable letters, black low-heeled pumps"
+  }
+ },
+ "palette_exclude": {
+  "character": [
+   "floor_fine",
+   "leaf"
+  ],
+  "object": [
+   "leaf",
+   "yellow",
+   "floor_fine",
+   "skin",
+   "blush",
+   "hair",
+   "mauve"
+  ],
+  "surface": [
+   "leaf",
+   "yellow",
+   "skin",
+   "blush",
+   "hair",
+   "mauve",
+   "gold",
+   "lamp",
+   "wine",
+   "screen",
+   "glass",
+   "night",
+   "olive",
+   "pink",
+   "violet"
+  ]
+ },
+ "palette": {
+  "outline": [
+   "171214",
+   "281c1c"
+  ],
+  "wood": [
+   "35231d",
+   "483028",
+   "5e4236",
+   "755444",
+   "8f6b55",
+   "ab8468"
+  ],
+  "warm_wood": [
+   "3b241b",
+   "6b4030",
+   "8f6046",
+   "b5825c"
+  ],
+  "olive": [
+   "4d4a26",
+   "6f6a34",
+   "928a4a"
+  ],
+  "floor_fine": [
+   "4c3228",
+   "553a2e",
+   "5a3e32",
+   "644538",
+   "6b4b3d"
+  ],
+  "gold": [
+   "5a3d20",
+   "86602f",
+   "ad8343",
+   "cfa65f",
+   "edd18c"
+  ],
+  "blue_fabric": [
+   "2a2f3d",
+   "3c4557",
+   "535e73",
+   "6e798f",
+   "919bae"
+  ],
+  "cream": [
+   "8c7662",
+   "b29c84",
+   "d2bea4",
+   "e7d8c2",
+   "f7eddd"
+  ],
+  "skin": [
+   "99604c",
+   "c48566",
+   "e2a986",
+   "f6c8a4",
+   "fddfc4"
+  ],
+  "blush": [
+   "d98a78"
+  ],
+  "hair": [
+   "3b2a28",
+   "54403c",
+   "7c5f59"
+  ],
+  "neutral": [
+   "3f3f45",
+   "5d5d63",
+   "828187",
+   "a5a0a0",
+   "c9c6c6",
+   "ebe8e6"
+  ],
+  "green": [
+   "252f22",
+   "3e5441",
+   "596735",
+   "7e8a48",
+   "a6ad68"
+  ],
+  "wine": [
+   "3f1822",
+   "5e2230",
+   "7a2e3b",
+   "9e444c",
+   "c26a66"
+  ],
+  "mauve": [
+   "42323d",
+   "5e4855",
+   "7d6474",
+   "9f8494"
+  ],
+  "wall": [
+   "6b5a4c",
+   "867363",
+   "a18c7a",
+   "bba692"
+  ],
+  "leaf": [
+   "32320f",
+   "50561a",
+   "6b701f",
+   "868a24",
+   "a09e2c",
+   "b8b03a"
+  ],
+  "night": [
+   "2e2838"
+  ],
+  "screen": [
+   "1c2a30",
+   "5fae95"
+  ],
+  "glass": [
+   "9db8cf",
+   "cbddea"
+  ],
+  "lamp": [
+   "f7dfa6",
+   "fff3d2"
+  ],
+  "yellow": [
+   "d9b02c",
+   "f4dc6a"
+  ],
+  "pink": [
+   "a04a78",
+   "cf6f9f",
+   "e8a0c0",
+   "f6cfdd"
+  ],
+  "violet": [
+   "4a2f6b",
+   "6f4a94",
+   "9672b8",
+   "bfa2d8"
+  ]
+ }
+}

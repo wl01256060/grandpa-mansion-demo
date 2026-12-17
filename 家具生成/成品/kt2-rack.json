@@ -1,0 +1,29 @@
+{
+ "type": "kt2_rack_side",
+ "body": [
+  48,
+  290
+ ],
+ "target": [
+  48,
+  290
+ ],
+ "pivot": [
+  24,
+  290
+ ],
+ "footprint": [
+  45,
+  140
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-rack",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  48,
+  296
+ ],
+ "colors": 57
+}

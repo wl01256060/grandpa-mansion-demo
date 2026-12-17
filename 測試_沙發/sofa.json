@@ -1,0 +1,28 @@
+{
+ "type": "sofa3",
+ "body": [
+  216,
+  120
+ ],
+ "target": [
+  216,
+  120
+ ],
+ "pivot": [
+  108,
+  120
+ ],
+ "footprint": [
+  216,
+  64
+ ],
+ "color_error": 0.035,
+ "id": "sofa",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  216,
+  120
+ ],
+ "colors": 32
+}

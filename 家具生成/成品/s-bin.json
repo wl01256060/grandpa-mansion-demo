@@ -1,0 +1,29 @@
+{
+ "type": "s_bin",
+ "body": [
+  66,
+  58
+ ],
+ "target": [
+  72,
+  58
+ ],
+ "pivot": [
+  33,
+  58
+ ],
+ "footprint": [
+  64,
+  22
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-bin",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  66,
+  64
+ ],
+ "colors": 48
+}

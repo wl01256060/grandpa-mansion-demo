@@ -1,0 +1,29 @@
+{
+ "type": "g_jars",
+ "body": [
+  102,
+  90
+ ],
+ "target": [
+  102,
+  90
+ ],
+ "pivot": [
+  51,
+  90
+ ],
+ "footprint": [
+  96,
+  32
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-jars",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  102,
+  96
+ ],
+ "colors": 65
+}

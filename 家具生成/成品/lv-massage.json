@@ -1,0 +1,29 @@
+{
+ "type": "massage_chair",
+ "body": [
+  84,
+  118
+ ],
+ "target": [
+  96,
+  118
+ ],
+ "pivot": [
+  42,
+  118
+ ],
+ "footprint": [
+  86,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-massage",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  84,
+  124
+ ],
+ "colors": 48
+}

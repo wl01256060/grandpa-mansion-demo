@@ -1,0 +1,1 @@
+e-photowall|e_photowall|none||建置腳本/hall/ref/photowall.png|copy the style and frame of the last attached reference image (a crop from a room illustration of this same game), shown alone: ONE single ornate gold-framed black-and-white photograph of two men in suits shaking hands and smiling at the camera, portrait orientation, only this one frame

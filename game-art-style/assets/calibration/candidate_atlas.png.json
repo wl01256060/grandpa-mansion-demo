@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "candidate_test": true,
+  "gap": 6,
+  "rotation": false,
+  "scale": 1,
+  "entries": [
+    {
+      "id": "male",
+      "rect": [
+        6,
+        6,
+        58,
+        150
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    },
+    {
+      "id": "female",
+      "rect": [
+        70,
+        6,
+        67,
+        150
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    },
+    {
+      "id": "desk",
+      "rect": [
+        143,
+        6,
+        129,
+        96
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    },
+    {
+      "id": "sofa",
+      "rect": [
+        278,
+        6,
+        160,
+        96
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    },
+    {
+      "id": "bookcase",
+      "rect": [
+        6,
+        162,
+        83,
+        176
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    },
+    {
+      "id": "floor",
+      "rect": [
+        95,
+        162,
+        64,
+        64
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    },
+    {
+      "id": "wall",
+      "rect": [
+        165,
+        162,
+        64,
+        192
+      ],
+      "pivot": null,
+      "offset": null,
+      "approval": "CANDIDATE"
+    }
+  ]
+}

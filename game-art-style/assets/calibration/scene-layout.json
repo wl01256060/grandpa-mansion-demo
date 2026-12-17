@@ -1,0 +1,614 @@
+{
+  "canvas": [
+    640,
+    576
+  ],
+  "objects": [
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        0,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        0,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        0,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        0,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        0,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        0,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        0,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        64,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        64,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        64,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        64,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        64,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        64,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        64,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        128,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        128,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        128,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        128,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        128,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        128,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        128,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        192,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        192,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        192,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        192,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        192,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        192,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        192,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        256,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        256,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        256,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        256,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        256,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        256,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        256,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        320,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        320,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        320,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        320,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        320,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        320,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        320,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        384,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        384,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        384,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        384,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        384,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        384,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        384,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        448,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        448,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        448,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        448,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        448,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        448,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        448,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        512,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        512,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        512,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        512,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        512,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        512,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        512,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/wall.png",
+      "xy": [
+        576,
+        0
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        576,
+        192
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        576,
+        256
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        576,
+        320
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        576,
+        384
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        576,
+        448
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/floor.png",
+      "xy": [
+        576,
+        512
+      ],
+      "layer": 0
+    },
+    {
+      "path": "assets/candidates/round2/native/bookcase.png",
+      "xy": [
+        32,
+        44
+      ],
+      "layer": 1,
+      "sort_y": 220
+    },
+    {
+      "path": "assets/candidates/round2/native/sofa.png",
+      "xy": [
+        375,
+        178
+      ],
+      "layer": 1,
+      "sort_y": 274
+    },
+    {
+      "path": "assets/candidates/round2/native/desk.png",
+      "xy": [
+        90,
+        324
+      ],
+      "layer": 1,
+      "sort_y": 420
+    },
+    {
+      "path": "assets/candidates/round2/native/male.png",
+      "xy": [
+        265,
+        250
+      ],
+      "layer": 1,
+      "sort_y": 400
+    },
+    {
+      "path": "assets/candidates/round2/native/female.png",
+      "xy": [
+        440,
+        330
+      ],
+      "layer": 1,
+      "sort_y": 480
+    }
+  ],
+  "status": "CANDIDATE_TEST"
+}

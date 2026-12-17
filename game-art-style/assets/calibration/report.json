@@ -1,0 +1,2030 @@
+{
+  "status": "CANDIDATE",
+  "assets": [
+    {
+      "id": "male",
+      "dimensions": {
+        "canvas": [
+          58,
+          150
+        ],
+        "bbox": [
+          0,
+          0,
+          58,
+          150
+        ],
+        "actual": [
+          58,
+          150
+        ],
+        "target": [
+          null,
+          150
+        ],
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 2448,
+        "opaque": 6252,
+        "partial": 0,
+        "kind": "body"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGBA",
+        "transparent": 1042451,
+        "opaque": 0,
+        "partial": 530413,
+        "kind": "body"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 3855,
+        "visible_pixels": 6252,
+        "groups": 6091,
+        "mean_group": 1.026,
+        "singleton_pixel_fraction": 0.953,
+        "mean_adjacent_rgb_difference": 20.721,
+        "top_colors": [
+          [
+            [
+              253,
+              205,
+              162,
+              255
+            ],
+            23
+          ],
+          [
+            [
+              39,
+              23,
+              20,
+              255
+            ],
+            23
+          ],
+          [
+            [
+              38,
+              22,
+              19,
+              255
+            ],
+            23
+          ],
+          [
+            [
+              38,
+              23,
+              20,
+              255
+            ],
+            22
+          ],
+          [
+            [
+              40,
+              24,
+              20,
+              255
+            ],
+            22
+          ],
+          [
+            [
+              253,
+              203,
+              160,
+              255
+            ],
+            20
+          ],
+          [
+            [
+              253,
+              204,
+              161,
+              255
+            ],
+            20
+          ],
+          [
+            [
+              42,
+              25,
+              21,
+              255
+            ],
+            19
+          ],
+          [
+            [
+              39,
+              23,
+              19,
+              255
+            ],
+            19
+          ],
+          [
+            [
+              254,
+              204,
+              161,
+              255
+            ],
+            18
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "REVIEW",
+      "head_ratio": {
+        "status": "REVIEW",
+        "approx_native_head_height": 49.4,
+        "approx_ratio": 3.04,
+        "target": [
+          2.1,
+          2.5
+        ],
+        "source_landmarks_y": [
+          90,
+          535,
+          1441
+        ],
+        "note": "Visual approximate landmarks from raw preview, not exact annotation; appears too long; do not approve."
+      },
+      "width_reference": {
+        "actual": 58,
+        "range": [
+          64,
+          84
+        ],
+        "status": "REVIEW"
+      }
+    },
+    {
+      "id": "female",
+      "dimensions": {
+        "canvas": [
+          67,
+          150
+        ],
+        "bbox": [
+          0,
+          0,
+          67,
+          150
+        ],
+        "actual": [
+          67,
+          150
+        ],
+        "target": [
+          null,
+          150
+        ],
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 2417,
+        "opaque": 7633,
+        "partial": 0,
+        "kind": "body"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGBA",
+        "transparent": 1064711,
+        "opaque": 0,
+        "partial": 508153,
+        "kind": "body"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 5889,
+        "visible_pixels": 7633,
+        "groups": 7567,
+        "mean_group": 1.009,
+        "singleton_pixel_fraction": 0.9839,
+        "mean_adjacent_rgb_difference": 27.708,
+        "top_colors": [
+          [
+            [
+              253,
+              204,
+              165,
+              255
+            ],
+            21
+          ],
+          [
+            [
+              253,
+              205,
+              166,
+              255
+            ],
+            20
+          ],
+          [
+            [
+              253,
+              203,
+              164,
+              255
+            ],
+            12
+          ],
+          [
+            [
+              254,
+              206,
+              167,
+              255
+            ],
+            10
+          ],
+          [
+            [
+              149,
+              55,
+              62,
+              255
+            ],
+            10
+          ],
+          [
+            [
+              52,
+              25,
+              19,
+              255
+            ],
+            9
+          ],
+          [
+            [
+              254,
+              205,
+              165,
+              255
+            ],
+            9
+          ],
+          [
+            [
+              254,
+              205,
+              166,
+              255
+            ],
+            9
+          ],
+          [
+            [
+              254,
+              222,
+              181,
+              255
+            ],
+            9
+          ],
+          [
+            [
+              253,
+              223,
+              183,
+              255
+            ],
+            9
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "REVIEW",
+      "head_ratio": {
+        "status": "REVIEW",
+        "approx_native_head_height": 49.0,
+        "approx_ratio": 3.06,
+        "target": [
+          2.1,
+          2.5
+        ],
+        "source_landmarks_y": [
+          177,
+          570,
+          1380
+        ],
+        "note": "Visual approximate landmarks from raw preview, not exact annotation; appears too long; do not approve."
+      },
+      "width_reference": {
+        "actual": 67,
+        "range": [
+          64,
+          84
+        ],
+        "status": "PASS"
+      }
+    },
+    {
+      "id": "desk",
+      "dimensions": {
+        "canvas": [
+          129,
+          96
+        ],
+        "bbox": [
+          0,
+          0,
+          129,
+          96
+        ],
+        "actual": [
+          129,
+          96
+        ],
+        "target": [
+          128,
+          96
+        ],
+        "tolerance": 2,
+        "status": "PASS"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 4176,
+        "opaque": 8208,
+        "partial": 0,
+        "kind": "body"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGBA",
+        "transparent": 771932,
+        "opaque": 1698,
+        "partial": 798898,
+        "kind": "body"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 6403,
+        "visible_pixels": 8208,
+        "groups": 8140,
+        "mean_group": 1.008,
+        "singleton_pixel_fraction": 0.9838,
+        "mean_adjacent_rgb_difference": 35.18,
+        "top_colors": [
+          [
+            [
+              42,
+              24,
+              22,
+              255
+            ],
+            21
+          ],
+          [
+            [
+              42,
+              25,
+              22,
+              255
+            ],
+            17
+          ],
+          [
+            [
+              41,
+              24,
+              22,
+              255
+            ],
+            15
+          ],
+          [
+            [
+              42,
+              25,
+              23,
+              255
+            ],
+            15
+          ],
+          [
+            [
+              43,
+              25,
+              22,
+              255
+            ],
+            14
+          ],
+          [
+            [
+              41,
+              23,
+              21,
+              255
+            ],
+            14
+          ],
+          [
+            [
+              41,
+              24,
+              21,
+              255
+            ],
+            13
+          ],
+          [
+            [
+              43,
+              26,
+              24,
+              255
+            ],
+            13
+          ],
+          [
+            [
+              43,
+              25,
+              23,
+              255
+            ],
+            13
+          ],
+          [
+            [
+              41,
+              25,
+              23,
+              255
+            ],
+            11
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "REVIEW",
+      "head_ratio": "N/A"
+    },
+    {
+      "id": "sofa",
+      "dimensions": {
+        "canvas": [
+          160,
+          96
+        ],
+        "bbox": [
+          0,
+          0,
+          160,
+          96
+        ],
+        "actual": [
+          160,
+          96
+        ],
+        "target": [
+          176,
+          96
+        ],
+        "tolerance": 2,
+        "status": "FAIL"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 4476,
+        "opaque": 10884,
+        "partial": 0,
+        "kind": "body"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGBA",
+        "transparent": 767408,
+        "opaque": 1190,
+        "partial": 804754,
+        "kind": "body"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 7689,
+        "visible_pixels": 10884,
+        "groups": 10813,
+        "mean_group": 1.007,
+        "singleton_pixel_fraction": 0.9871,
+        "mean_adjacent_rgb_difference": 22.72,
+        "top_colors": [
+          [
+            [
+              36,
+              24,
+              23,
+              255
+            ],
+            13
+          ],
+          [
+            [
+              107,
+              89,
+              47,
+              255
+            ],
+            13
+          ],
+          [
+            [
+              106,
+              88,
+              47,
+              255
+            ],
+            12
+          ],
+          [
+            [
+              144,
+              119,
+              62,
+              255
+            ],
+            12
+          ],
+          [
+            [
+              108,
+              89,
+              47,
+              255
+            ],
+            12
+          ],
+          [
+            [
+              34,
+              23,
+              22,
+              255
+            ],
+            12
+          ],
+          [
+            [
+              97,
+              81,
+              46,
+              255
+            ],
+            12
+          ],
+          [
+            [
+              35,
+              23,
+              21,
+              255
+            ],
+            11
+          ],
+          [
+            [
+              37,
+              25,
+              23,
+              255
+            ],
+            11
+          ],
+          [
+            [
+              36,
+              24,
+              22,
+              255
+            ],
+            11
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "REVIEW",
+      "head_ratio": "N/A"
+    },
+    {
+      "id": "bookcase",
+      "dimensions": {
+        "canvas": [
+          83,
+          176
+        ],
+        "bbox": [
+          0,
+          0,
+          83,
+          176
+        ],
+        "actual": [
+          83,
+          176
+        ],
+        "target": [
+          96,
+          176
+        ],
+        "tolerance": 2,
+        "status": "FAIL"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 2233,
+        "opaque": 12375,
+        "partial": 0,
+        "kind": "body"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGBA",
+        "transparent": 712089,
+        "opaque": 1559,
+        "partial": 859704,
+        "kind": "body"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 8487,
+        "visible_pixels": 12375,
+        "groups": 12183,
+        "mean_group": 1.016,
+        "singleton_pixel_fraction": 0.9706,
+        "mean_adjacent_rgb_difference": 29.772,
+        "top_colors": [
+          [
+            [
+              32,
+              22,
+              21,
+              255
+            ],
+            47
+          ],
+          [
+            [
+              33,
+              23,
+              22,
+              255
+            ],
+            34
+          ],
+          [
+            [
+              33,
+              22,
+              21,
+              255
+            ],
+            33
+          ],
+          [
+            [
+              31,
+              21,
+              20,
+              255
+            ],
+            25
+          ],
+          [
+            [
+              27,
+              19,
+              19,
+              255
+            ],
+            23
+          ],
+          [
+            [
+              36,
+              24,
+              23,
+              255
+            ],
+            22
+          ],
+          [
+            [
+              34,
+              23,
+              22,
+              255
+            ],
+            21
+          ],
+          [
+            [
+              35,
+              24,
+              23,
+              255
+            ],
+            21
+          ],
+          [
+            [
+              28,
+              20,
+              20,
+              255
+            ],
+            19
+          ],
+          [
+            [
+              34,
+              24,
+              23,
+              255
+            ],
+            19
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "REVIEW",
+      "head_ratio": "N/A"
+    },
+    {
+      "id": "floor",
+      "dimensions": {
+        "canvas": [
+          64,
+          64
+        ],
+        "bbox": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "actual": [
+          64,
+          64
+        ],
+        "target": [
+          64,
+          64
+        ],
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 0,
+        "opaque": 4096,
+        "partial": 0,
+        "kind": "tile"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGB",
+        "transparent": 0,
+        "opaque": 1572516,
+        "partial": 0,
+        "kind": "tile"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 1603,
+        "visible_pixels": 4096,
+        "groups": 4061,
+        "mean_group": 1.009,
+        "singleton_pixel_fraction": 0.9832,
+        "mean_adjacent_rgb_difference": 9.77,
+        "top_colors": [
+          [
+            [
+              104,
+              63,
+              49,
+              255
+            ],
+            21
+          ],
+          [
+            [
+              98,
+              60,
+              48,
+              255
+            ],
+            18
+          ],
+          [
+            [
+              110,
+              65,
+              49,
+              255
+            ],
+            17
+          ],
+          [
+            [
+              140,
+              79,
+              52,
+              255
+            ],
+            16
+          ],
+          [
+            [
+              99,
+              61,
+              49,
+              255
+            ],
+            15
+          ],
+          [
+            [
+              105,
+              63,
+              49,
+              255
+            ],
+            15
+          ],
+          [
+            [
+              102,
+              62,
+              49,
+              255
+            ],
+            15
+          ],
+          [
+            [
+              111,
+              66,
+              50,
+              255
+            ],
+            15
+          ],
+          [
+            [
+              101,
+              62,
+              49,
+              255
+            ],
+            14
+          ],
+          [
+            [
+              110,
+              65,
+              50,
+              255
+            ],
+            14
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "N/A",
+      "head_ratio": "N/A",
+      "tile": {
+        "status": "REVIEW",
+        "horizontal_mean_rgb_jump": 21.614583333333332,
+        "vertical_mean_rgb_jump": 14.005208333333334,
+        "opaque": true,
+        "variants": 1,
+        "preview": "assets/calibration/floor_repeat.png",
+        "note": "Seam metric is diagnostic; visually review phase and continuity; multi-variant validation pending unless all relevant pairs tested."
+      }
+    },
+    {
+      "id": "wall",
+      "dimensions": {
+        "canvas": [
+          64,
+          192
+        ],
+        "bbox": [
+          0,
+          0,
+          64,
+          192
+        ],
+        "actual": [
+          64,
+          192
+        ],
+        "target": [
+          64,
+          192
+        ],
+        "tolerance": 0,
+        "status": "PASS"
+      },
+      "alpha": {
+        "status": "PASS",
+        "mode": "RGBA",
+        "transparent": 0,
+        "opaque": 12288,
+        "partial": 0,
+        "kind": "tile"
+      },
+      "raw_alpha": {
+        "status": "FAIL",
+        "mode": "RGB",
+        "transparent": 0,
+        "opaque": 1572528,
+        "partial": 0,
+        "kind": "tile"
+      },
+      "pixel_style": {
+        "status": "REVIEW",
+        "colors": 3947,
+        "visible_pixels": 12288,
+        "groups": 11882,
+        "mean_group": 1.034,
+        "singleton_pixel_fraction": 0.9374,
+        "mean_adjacent_rgb_difference": 10.452,
+        "top_colors": [
+          [
+            [
+              234,
+              192,
+              153,
+              255
+            ],
+            168
+          ],
+          [
+            [
+              235,
+              193,
+              154,
+              255
+            ],
+            143
+          ],
+          [
+            [
+              233,
+              191,
+              152,
+              255
+            ],
+            103
+          ],
+          [
+            [
+              234,
+              191,
+              152,
+              255
+            ],
+            98
+          ],
+          [
+            [
+              235,
+              192,
+              153,
+              255
+            ],
+            97
+          ],
+          [
+            [
+              234,
+              192,
+              154,
+              255
+            ],
+            91
+          ],
+          [
+            [
+              232,
+              189,
+              151,
+              255
+            ],
+            89
+          ],
+          [
+            [
+              233,
+              190,
+              152,
+              255
+            ],
+            87
+          ],
+          [
+            [
+              233,
+              191,
+              153,
+              255
+            ],
+            84
+          ],
+          [
+            [
+              234,
+              193,
+              154,
+              255
+            ],
+            82
+          ]
+        ],
+        "note": "Exact RGBA 4-connected statistics; not an art pass or material segmentation."
+      },
+      "art": "REVIEW",
+      "projection": "N/A",
+      "head_ratio": "N/A",
+      "tile": {
+        "status": "REVIEW",
+        "horizontal_mean_rgb_jump": 4.552083333333333,
+        "vertical_mean_rgb_jump": null,
+        "opaque": true,
+        "variants": 1,
+        "preview": "assets/calibration/wall_repeat.png",
+        "note": "Seam metric is diagnostic; visually review phase and continuity; multi-variant validation pending unless all relevant pairs tested."
+      }
+    }
+  ],
+  "cross_account": "NOT TESTED",
+  "engine": "NOT TESTED",
+  "atlas": {
+    "status": "PASS",
+    "candidate_test": true,
+    "gap": 6,
+    "rotation": false,
+    "scale": 1,
+    "entries": [
+      {
+        "id": "male",
+        "rect": [
+          6,
+          6,
+          58,
+          150
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      },
+      {
+        "id": "female",
+        "rect": [
+          70,
+          6,
+          67,
+          150
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      },
+      {
+        "id": "desk",
+        "rect": [
+          143,
+          6,
+          129,
+          96
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      },
+      {
+        "id": "sofa",
+        "rect": [
+          278,
+          6,
+          160,
+          96
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      },
+      {
+        "id": "bookcase",
+        "rect": [
+          6,
+          162,
+          83,
+          176
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      },
+      {
+        "id": "floor",
+        "rect": [
+          95,
+          162,
+          64,
+          64
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      },
+      {
+        "id": "wall",
+        "rect": [
+          165,
+          162,
+          64,
+          192
+        ],
+        "pivot": null,
+        "offset": null,
+        "approval": "CANDIDATE"
+      }
+    ]
+  },
+  "assembly": {
+    "status": "PASS",
+    "canvas": [
+      640,
+      576
+    ],
+    "scale": 1,
+    "placements": [
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          0,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          0,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          0,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          0,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          0,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          0,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          0,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          64,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          64,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          64,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          64,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          64,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          64,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          64,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          128,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          128,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          128,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          128,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          128,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          128,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          128,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          192,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          192,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          192,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          192,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          192,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          192,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          192,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          256,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          256,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          256,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          256,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          256,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          256,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          256,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          320,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          320,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          320,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          320,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          320,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          320,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          320,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          384,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          384,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          384,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          384,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          384,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          384,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          384,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          448,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          448,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          448,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          448,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          448,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          448,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          448,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          512,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          512,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          512,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          512,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          512,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          512,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          512,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/wall.png",
+        "xy": [
+          576,
+          0
+        ],
+        "size": [
+          64,
+          192
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          576,
+          192
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          576,
+          256
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          576,
+          320
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          576,
+          384
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          576,
+          448
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/floor.png",
+        "xy": [
+          576,
+          512
+        ],
+        "size": [
+          64,
+          64
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/bookcase.png",
+        "xy": [
+          32,
+          44
+        ],
+        "size": [
+          83,
+          176
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/sofa.png",
+        "xy": [
+          375,
+          178
+        ],
+        "size": [
+          160,
+          96
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/male.png",
+        "xy": [
+          265,
+          250
+        ],
+        "size": [
+          58,
+          150
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/desk.png",
+        "xy": [
+          90,
+          324
+        ],
+        "size": [
+          129,
+          96
+        ]
+      },
+      {
+        "path": "assets/candidates/round2/native/female.png",
+        "xy": [
+          440,
+          330
+        ],
+        "size": [
+          67,
+          150
+        ]
+      }
+    ],
+    "note": "Compositing only; collisions, interactions and lighting not tested."
+  },
+  "legacy_byte_identical": {
+    "references/legacy-v1.1.1.md": true,
+    "bedroom-refs/grandpa-approved-room.png": true,
+    "bedroom-refs/grandpa-approved-sprites.png": true,
+    "scene-profiles/grandpa-bedroom.md": true
+  },
+  "self_test": "PASS",
+  "art_approval": "NOT TESTED",
+  "scene_visual_review": "REVIEW",
+  "reference_index_missing_planned_visuals": true
+}

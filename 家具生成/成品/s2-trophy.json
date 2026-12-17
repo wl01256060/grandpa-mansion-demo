@@ -1,0 +1,29 @@
+{
+ "type": "s2_trophy",
+ "body": [
+  105,
+  210
+ ],
+ "target": [
+  116,
+  210
+ ],
+ "pivot": [
+  52,
+  210
+ ],
+ "footprint": [
+  112,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-trophy",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  105,
+  216
+ ],
+ "colors": 82
+}

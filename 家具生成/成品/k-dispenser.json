@@ -1,0 +1,29 @@
+{
+ "type": "k_dispenser",
+ "body": [
+  50,
+  140
+ ],
+ "target": [
+  52,
+  140
+ ],
+ "pivot": [
+  25,
+  140
+ ],
+ "footprint": [
+  56,
+  26
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-dispenser",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  50,
+  146
+ ],
+ "colors": 73
+}

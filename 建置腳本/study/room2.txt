@@ -1,0 +1,26 @@
+# 書房整間重做 v2：整間房間圖的家具清單（room.py gen study 建置腳本/study/room2.txt ...）
+# 每行一件英文描述；靠左牆朝右加 @left，靠右牆朝左加 @right。
+# 後牆
+a very wide carved deep walnut library bookcase wall against the back wall, two sections with a brass rail and a rolling library ladder, shelves of old hardcover books in muted green, brown and ivory spines, a few boxed DVDs and small brass ornaments
+a low carved deep walnut credenza against the back wall with a brush rack of calligraphy brushes, an inkstone and a jade paperweight on top
+a tall deep walnut glass-front display cabinet against the back wall with company plaques, a crystal award, a framed digital photo frame and a jade horse inside
+a deep walnut cabinet against the back wall whose lower doors stand open to show a heavy black iron safe with a brass dial, a wrapped New Year gift box on top
+# 中間
+a huge carved deep walnut partner desk with a forest green leather top, on it a brass banker's lamp, an old abacus, a black rotary telephone, an open ledger and a fountain pen
+a high-back swivel executive chair in caramel brown leather with button tufting and brass nailheads, behind the desk
+two walnut armchairs with deep forest green velvet seats facing the desk, seen from the back
+a round marble-top walnut games table with a Chinese chess board in mid-game, and two blue-and-white porcelain drum stools beside it
+a carved bamboo-and-walnut Chinese birdcage hanging on a tall carved wooden stand with a small canary inside
+a deep walnut roll-top secretary desk with the roll top open and letters in the pigeonholes @right
+# 前面
+a caramel leather chaise lounge with brass nailheads and a folded ivory throw, reading glasses on the seat @left
+a small walnut cigar humidor side table with a crystal decanter and a soy sauce gift bottle on top
+a tall aged brass floor lamp shaped like a standing crane holding a green glass shade
+a tall rubber plant in a square deep walnut planter box with brass corners
+a brass-banded walnut waste basket with crumpled papers
+a casual floor stack of old account ledgers and vinyl record sleeves tied with string
+a large flat rectangular deep forest green rug with an ivory and brass border under the desk area
+# 牆上
+a tall window in the back wall with walnut louvered shutters half open and forest green drapes
+two aged brass double-arm wall sconces with green glass shades on the back wall
+a large carved walnut relief panel of galloping horses hanging on the back wall above the credenza

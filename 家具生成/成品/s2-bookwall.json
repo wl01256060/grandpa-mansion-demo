@@ -1,0 +1,29 @@
+{
+ "type": "s2_bookwall",
+ "body": [
+  263,
+  210
+ ],
+ "target": [
+  300,
+  210
+ ],
+ "pivot": [
+  131,
+  210
+ ],
+ "footprint": [
+  296,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-bookwall",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  263,
+  216
+ ],
+ "colors": 90
+}

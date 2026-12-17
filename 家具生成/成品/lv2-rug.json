@@ -1,0 +1,26 @@
+{
+ "type": "lv2_rug",
+ "body": [
+  487,
+  226
+ ],
+ "target": [
+  500,
+  226
+ ],
+ "pivot": [
+  243,
+  226
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-rug",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  487,
+  226
+ ],
+ "colors": 72
+}

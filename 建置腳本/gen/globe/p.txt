@@ -1,0 +1,7 @@
+Use $imagegen (built-in image generation, not the API, no code drawing) to make exactly ONE image with the attached image as reference. Pass the prompt below through unchanged. Then report the saved file path as the last line. Do nothing else; no retries or post-processing.
+
+Generate one image. Subject: one antique floor-standing globe: muted sepia and dusty blue-gray world globe held in an aged brass ring on a turned dark walnut three-legged stand.
+Exactly ONE isolated object, centered, fully inside the frame with generous margin, filling about 70% of the canvas. Solid flat pure magenta #FF00FF background. No floor, no shadow, nothing else. Overall silhouette width:height = 72:104.
+Use the attached image only as the style reference; do not copy its objects, pillows or plants. Style: match the attached reference image exactly - retro luxury pixel art with clean color clusters with rich small details (wood grain, highlights, carved edges), bold near-black outlines as thick as in the reference image, 3 to 5 tones per material, muted dark walnut, aged brass, blue-gray fabric and ivory. Front-facing orthographic 3/4 top-down view: top surface and front face visible, all horizontal lines level.
+Light comes from directly above: top surfaces lightest, front faces mid-tone, undersides and recesses darkest, left and right sides equally lit.
+Do not include text, labels, size notes, checkmarks, multiple views, catalog sheets, room scenes, borders, gradients, blur, dithering, noise, glow, or magenta on the object.

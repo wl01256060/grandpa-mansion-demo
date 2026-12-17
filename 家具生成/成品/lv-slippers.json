@@ -1,0 +1,26 @@
+{
+ "type": "prop_m",
+ "body": [
+  40,
+  33
+ ],
+ "target": [
+  null,
+  40
+ ],
+ "pivot": [
+  20,
+  33
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-slippers",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  40,
+  33
+ ],
+ "colors": 35
+}

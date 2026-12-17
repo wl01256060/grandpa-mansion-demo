@@ -1,0 +1,29 @@
+{
+ "type": "k_stool",
+ "body": [
+  44,
+  78
+ ],
+ "target": [
+  50,
+  78
+ ],
+ "pivot": [
+  22,
+  78
+ ],
+ "footprint": [
+  40,
+  18
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-stool",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  44,
+  84
+ ],
+ "colors": 44
+}

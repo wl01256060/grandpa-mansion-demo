@@ -1,0 +1,29 @@
+{
+ "type": "k_counter",
+ "body": [
+  108,
+  104
+ ],
+ "target": [
+  108,
+  104
+ ],
+ "pivot": [
+  54,
+  104
+ ],
+ "footprint": [
+  108,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-counter",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  108,
+  110
+ ],
+ "colors": 79
+}

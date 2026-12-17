@@ -1,0 +1,9 @@
+# 圖片和壓縮檔用 Git LFS 存，repo 才不會太肥
+*.png filter=lfs diff=lfs merge=lfs -text
+*.gif filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.aseprite filter=lfs diff=lfs merge=lfs -text
+# demo 是建置出來的：衝突時不手動合併，重跑 建置腳本/build_demo.sh
+grandpa-mansion-demo.html merge=binary -diff
+爺爺還沒死_企劃書v3.html -diff

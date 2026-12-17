@@ -1,0 +1,26 @@
+{
+ "type": "e2_lantern",
+ "body": [
+  40,
+  70
+ ],
+ "target": [
+  40,
+  70
+ ],
+ "pivot": [
+  20,
+  70
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-lantern",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  40,
+  70
+ ],
+ "colors": 45
+}

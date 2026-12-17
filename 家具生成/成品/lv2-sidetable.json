@@ -1,0 +1,29 @@
+{
+ "type": "lv2_sidetable",
+ "body": [
+  69,
+  150
+ ],
+ "target": [
+  76,
+  150
+ ],
+ "pivot": [
+  34,
+  150
+ ],
+ "footprint": [
+  50,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-sidetable",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  69,
+  156
+ ],
+ "colors": 76
+}

@@ -1,0 +1,29 @@
+{
+ "type": "g_frames",
+ "body": [
+  140,
+  110
+ ],
+ "target": [
+  150,
+  110
+ ],
+ "pivot": [
+  70,
+  110
+ ],
+ "footprint": [
+  140,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-frames",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  140,
+  116
+ ],
+ "colors": 70
+}

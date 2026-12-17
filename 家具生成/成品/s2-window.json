@@ -1,0 +1,26 @@
+{
+ "type": "s2_window",
+ "body": [
+  132,
+  150
+ ],
+ "target": [
+  150,
+  150
+ ],
+ "pivot": [
+  66,
+  150
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-window",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  132,
+  150
+ ],
+ "colors": 73
+}

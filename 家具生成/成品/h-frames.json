@@ -1,0 +1,29 @@
+{
+ "type": "h_frames",
+ "body": [
+  129,
+  140
+ ],
+ "target": [
+  130,
+  140
+ ],
+ "pivot": [
+  64,
+  140
+ ],
+ "footprint": [
+  120,
+  26
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "h-frames",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  129,
+  146
+ ],
+ "colors": 69
+}

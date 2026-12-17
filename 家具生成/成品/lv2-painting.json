@@ -1,0 +1,26 @@
+{
+ "type": "lv2_painting",
+ "body": [
+  182,
+  104
+ ],
+ "target": [
+  190,
+  104
+ ],
+ "pivot": [
+  91,
+  104
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-painting",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  182,
+  104
+ ],
+ "colors": 65
+}

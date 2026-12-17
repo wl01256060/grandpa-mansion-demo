@@ -1,0 +1,29 @@
+{
+ "type": "kt2_table",
+ "body": [
+  217,
+  150
+ ],
+ "target": [
+  217,
+  150
+ ],
+ "pivot": [
+  108,
+  150
+ ],
+ "footprint": [
+  214,
+  70
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-table",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  217,
+  156
+ ],
+ "colors": 85
+}

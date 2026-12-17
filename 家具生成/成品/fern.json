@@ -1,0 +1,29 @@
+{
+ "type": "fern_stand",
+ "body": [
+  55,
+  124
+ ],
+ "target": [
+  56,
+  124
+ ],
+ "pivot": [
+  27,
+  124
+ ],
+ "footprint": [
+  36,
+  28
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "fern",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  55,
+  130
+ ],
+ "colors": 51
+}

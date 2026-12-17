@@ -1,0 +1,29 @@
+{
+ "type": "coffee_low",
+ "body": [
+  114,
+  42
+ ],
+ "target": [
+  112,
+  42
+ ],
+ "pivot": [
+  57,
+  42
+ ],
+ "footprint": [
+  108,
+  32
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "coffee",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  114,
+  48
+ ],
+ "colors": 41
+}

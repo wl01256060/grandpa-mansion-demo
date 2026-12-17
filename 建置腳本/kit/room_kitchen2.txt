@@ -1,0 +1,27 @@
+# 廚房整間重做 v2：整間房間圖的家具清單（room.py gen kitchen 建置腳本/kit/room_kitchen2.txt kt2-room ...）
+# 不沿用目前廚房的任何家具（k-*），每件重新設計；不和別的房間重複。
+# 每行一件英文描述；靠左牆朝右加 @left，靠右牆朝左加 @right。
+# 後牆（右端留門）
+a tall two-door sage green refrigerator cabinet with brass bar handles and fluted pilasters, built into the back wall at the far left
+a long run of sage green lower cabinets with a white marble countertop against the back wall, a deep white farmhouse sink with a brass bridge faucet, a dish rack with plates and a potted basil beside it
+a large cream enamel range cooker with six burners and two oven doors with brass rails against the back wall, a copper stock pot and a frying pan on the burners
+a sage green and brass canopy range hood above the cooker with a brass utensil rail holding copper ladles
+open honey-wood wall shelves on cream subway tile with jars of dried goods, stacked white bowls and small copper pans
+a tall sage green glass-front china hutch against the back wall with blue-and-white porcelain plates and teacups inside
+# 中間
+a long kitchen island with a sage green paneled base and a thick white marble top, a fruit bowl, a wooden chopping board with vegetables and a stand mixer on top
+three honey-wood counter stools with woven rush seats at the island, seen from the back
+a rectangular honey-wood farmhouse dining table for six with a cream linen runner, a vase of white peonies and a covered dim sum steamer basket
+honey-wood spindle-back dining chairs with sage cushions around the dining table, at different angles
+a brass and white marble rolling tea trolley with a clay teapot, small cups and a tin of tea leaves @right
+# 左右牆
+a tall sage green pantry larder cabinet with its doors half open showing jars, rice sacks and canned goods @left
+a honey-wood baker's rack with a woven bread basket, a row of pickling jars and hanging copper molds @right
+# 前面
+a large glazed ceramic water dispenser crock on a small wooden stand with a brass tap
+a pair of wicker baskets on the floor, one with leeks and cabbages, one with oranges
+a covered sage green enamel kitchen bin with a brass foot pedal
+a long flat rectangular cream and sage striped runner rug in front of the cooker and sink
+# 牆上
+a wide window in the back wall above the sink with cream cafe curtains and a row of small herb pots on the sill
+a round brass wall clock on the back wall

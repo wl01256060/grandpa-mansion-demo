@@ -1,0 +1,29 @@
+{
+ "type": "kt2_hutch",
+ "body": [
+  112,
+  216
+ ],
+ "target": [
+  124,
+  216
+ ],
+ "pivot": [
+  56,
+  216
+ ],
+ "footprint": [
+  120,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-hutch",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  112,
+  222
+ ],
+ "colors": 84
+}

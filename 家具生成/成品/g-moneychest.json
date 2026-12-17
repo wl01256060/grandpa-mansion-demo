@@ -1,0 +1,29 @@
+{
+ "type": "g_moneychest",
+ "body": [
+  105,
+  86
+ ],
+ "target": [
+  106,
+  86
+ ],
+ "pivot": [
+  52,
+  86
+ ],
+ "footprint": [
+  102,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-moneychest",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  105,
+  92
+ ],
+ "colors": 48
+}

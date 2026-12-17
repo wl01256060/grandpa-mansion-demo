@@ -1,0 +1,26 @@
+{
+ "type": "prop_l",
+ "body": [
+  56,
+  47
+ ],
+ "target": [
+  null,
+  56
+ ],
+ "pivot": [
+  28,
+  47
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv8-slippers",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  56,
+  47
+ ],
+ "colors": 44
+}

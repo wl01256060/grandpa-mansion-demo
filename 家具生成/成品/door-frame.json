@@ -1,0 +1,28 @@
+{
+ "type": "door_frame",
+ "body": [
+  138,
+  200
+ ],
+ "target": [
+  168,
+  200
+ ],
+ "pivot": [
+  69,
+  200
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "door-frame",
+ "status": "REVIEW",
+ "warnings": [
+  "寬 138px，目標 168px（-18%）。重生時註明整體寬高比 168:200，或加 --keep-width 採用生成的寬度"
+ ],
+ "size": [
+  138,
+  200
+ ],
+ "colors": 35
+}

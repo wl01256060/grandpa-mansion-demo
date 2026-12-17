@@ -1,0 +1,29 @@
+{
+ "type": "e2_lacquer",
+ "body": [
+  147,
+  110
+ ],
+ "target": [
+  150,
+  110
+ ],
+ "pivot": [
+  73,
+  110
+ ],
+ "footprint": [
+  140,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-lacquer",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  147,
+  116
+ ],
+ "colors": 44
+}

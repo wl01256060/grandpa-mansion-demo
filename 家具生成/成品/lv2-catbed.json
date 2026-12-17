@@ -1,0 +1,29 @@
+{
+ "type": "lv2_catbed",
+ "body": [
+  186,
+  80
+ ],
+ "target": [
+  186,
+  80
+ ],
+ "pivot": [
+  93,
+  80
+ ],
+ "footprint": [
+  112,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-catbed",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  186,
+  86
+ ],
+ "colors": 86
+}

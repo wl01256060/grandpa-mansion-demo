@@ -1,0 +1,29 @@
+{
+ "type": "kt2_stool",
+ "body": [
+  53,
+  96
+ ],
+ "target": [
+  58,
+  96
+ ],
+ "pivot": [
+  26,
+  96
+ ],
+ "footprint": [
+  44,
+  18
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-stool",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  53,
+  102
+ ],
+ "colors": 50
+}

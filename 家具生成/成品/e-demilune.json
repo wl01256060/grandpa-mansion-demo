@@ -1,0 +1,29 @@
+{
+ "type": "e_demilune",
+ "body": [
+  119,
+  120
+ ],
+ "target": [
+  119,
+  120
+ ],
+ "pivot": [
+  59,
+  120
+ ],
+ "footprint": [
+  111,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e-demilune",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  119,
+  126
+ ],
+ "colors": 86
+}

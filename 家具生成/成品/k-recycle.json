@@ -1,0 +1,29 @@
+{
+ "type": "k_recycle",
+ "body": [
+  91,
+  70
+ ],
+ "target": [
+  92,
+  70
+ ],
+ "pivot": [
+  45,
+  70
+ ],
+ "footprint": [
+  92,
+  26
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-recycle",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  91,
+  76
+ ],
+ "colors": 71
+}

@@ -1,0 +1,29 @@
+{
+ "type": "s_bosschair",
+ "body": [
+  87,
+  142
+ ],
+ "target": [
+  88,
+  142
+ ],
+ "pivot": [
+  43,
+  142
+ ],
+ "footprint": [
+  84,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-bosschair",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  87,
+  148
+ ],
+ "colors": 57
+}

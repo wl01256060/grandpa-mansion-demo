@@ -1,0 +1,29 @@
+{
+ "type": "jiahao",
+ "body": [
+  70,
+  150
+ ],
+ "target": [
+  null,
+  150
+ ],
+ "pivot": [
+  96,
+  176
+ ],
+ "footprint": null,
+ "head_ratio_before_after": [
+  2.56,
+  2.27
+ ],
+ "color_error": 0.046,
+ "id": "jiahao",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  192,
+  192
+ ],
+ "colors": 39
+}

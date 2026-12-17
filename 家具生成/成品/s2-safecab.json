@@ -1,0 +1,29 @@
+{
+ "type": "s2_safecab",
+ "body": [
+  118,
+  180
+ ],
+ "target": [
+  120,
+  180
+ ],
+ "pivot": [
+  59,
+  180
+ ],
+ "footprint": [
+  116,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-safecab",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  118,
+  186
+ ],
+ "colors": 68
+}

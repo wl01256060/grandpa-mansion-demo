@@ -1,0 +1,11 @@
+{
+  "player": "sprites/player-down.png",
+  "furniture": [
+    {
+      "id": "sink",
+      "type": "sink",
+      "path": "sprites/sink.png",
+      "surface_y": null
+    }
+  ]
+}

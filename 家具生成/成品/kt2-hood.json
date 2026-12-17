@@ -1,0 +1,26 @@
+{
+ "type": "kt2_hood",
+ "body": [
+  115,
+  124
+ ],
+ "target": [
+  128,
+  124
+ ],
+ "pivot": [
+  57,
+  124
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-hood",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  115,
+  124
+ ],
+ "colors": 61
+}

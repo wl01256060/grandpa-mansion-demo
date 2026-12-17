@@ -1,0 +1,29 @@
+{
+ "type": "lv2_palm",
+ "body": [
+  117,
+  190
+ ],
+ "target": [
+  120,
+  190
+ ],
+ "pivot": [
+  58,
+  190
+ ],
+ "footprint": [
+  60,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-palm",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  117,
+  196
+ ],
+ "colors": 76
+}

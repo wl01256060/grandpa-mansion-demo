@@ -1,0 +1,29 @@
+{
+ "type": "coffee_deep",
+ "body": [
+  122,
+  146
+ ],
+ "target": [
+  110,
+  146
+ ],
+ "pivot": [
+  61,
+  146
+ ],
+ "footprint": [
+  104,
+  46
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv7-coffee",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  122,
+  152
+ ],
+ "colors": 75
+}

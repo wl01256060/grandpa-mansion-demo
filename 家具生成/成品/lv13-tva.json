@@ -1,0 +1,32 @@
+{
+ "type": "tv_side",
+ "body": [
+  51,
+  270
+ ],
+ "target": [
+  80,
+  270
+ ],
+ "pivot": [
+  25,
+  270
+ ],
+ "footprint": [
+  66,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv13-tva",
+ "status": "REVIEW",
+ "warnings": [
+  "上窄下寬（上 179、下 292，61%），有透視。請重生並強調上下同寬",
+  "寬 51px，目標 80px（-36%）。重生時註明整體寬高比 80:270"
+ ],
+ "size": [
+  51,
+  276
+ ],
+ "colors": 76
+}

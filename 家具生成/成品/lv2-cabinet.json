@@ -1,0 +1,29 @@
+{
+ "type": "display_cabinet",
+ "body": [
+  94,
+  162
+ ],
+ "target": [
+  100,
+  162
+ ],
+ "pivot": [
+  47,
+  162
+ ],
+ "footprint": [
+  130,
+  24
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-cabinet",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  94,
+  168
+ ],
+ "colors": 73
+}

@@ -1,0 +1,29 @@
+{
+ "type": "g_crates",
+ "body": [
+  97,
+  110
+ ],
+ "target": [
+  98,
+  110
+ ],
+ "pivot": [
+  48,
+  110
+ ],
+ "footprint": [
+  94,
+  34
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-crates",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  97,
+  116
+ ],
+ "colors": 66
+}

@@ -1,0 +1,29 @@
+{
+ "type": "lounge_chair",
+ "body": [
+  106,
+  136
+ ],
+ "target": [
+  116,
+  136
+ ],
+ "pivot": [
+  53,
+  136
+ ],
+ "footprint": [
+  88,
+  38
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-chair3",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  106,
+  142
+ ],
+ "colors": 57
+}

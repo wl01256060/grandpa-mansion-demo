@@ -1,0 +1,212 @@
+[
+  {
+    "id": "male",
+    "path": "assets/candidates/round2/native/male.png",
+    "source": "assets/candidates/round2/male.png",
+    "raw_canvas": [
+      1024,
+      1536
+    ],
+    "threshold_bbox": [
+      247,
+      90,
+      766,
+      1441
+    ],
+    "crop_size": [
+      519,
+      1351
+    ],
+    "target": [
+      null,
+      150
+    ],
+    "tolerance": 0,
+    "actual": [
+      58,
+      150
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  },
+  {
+    "id": "female",
+    "path": "assets/candidates/round2/native/female.png",
+    "source": "assets/candidates/round2/female.png",
+    "raw_canvas": [
+      1024,
+      1536
+    ],
+    "threshold_bbox": [
+      229,
+      177,
+      763,
+      1380
+    ],
+    "crop_size": [
+      534,
+      1203
+    ],
+    "target": [
+      null,
+      150
+    ],
+    "tolerance": 0,
+    "actual": [
+      67,
+      150
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  },
+  {
+    "id": "desk",
+    "path": "assets/candidates/round2/native/desk.png",
+    "source": "assets/candidates/round2/desk.png",
+    "raw_canvas": [
+      1448,
+      1086
+    ],
+    "threshold_bbox": [
+      94,
+      88,
+      1347,
+      1019
+    ],
+    "crop_size": [
+      1253,
+      931
+    ],
+    "target": [
+      128,
+      96
+    ],
+    "tolerance": 2,
+    "actual": [
+      129,
+      96
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  },
+  {
+    "id": "sofa",
+    "path": "assets/candidates/round2/native/sofa.png",
+    "source": "assets/candidates/round2/sofa.png",
+    "raw_canvas": [
+      1672,
+      941
+    ],
+    "threshold_bbox": [
+      156,
+      40,
+      1517,
+      856
+    ],
+    "crop_size": [
+      1361,
+      816
+    ],
+    "target": [
+      176,
+      96
+    ],
+    "tolerance": 2,
+    "actual": [
+      160,
+      96
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  },
+  {
+    "id": "bookcase",
+    "path": "assets/candidates/round2/native/bookcase.png",
+    "source": "assets/candidates/round2/bookcase.png",
+    "raw_canvas": [
+      941,
+      1672
+    ],
+    "threshold_bbox": [
+      127,
+      68,
+      814,
+      1522
+    ],
+    "crop_size": [
+      687,
+      1454
+    ],
+    "target": [
+      96,
+      176
+    ],
+    "tolerance": 2,
+    "actual": [
+      83,
+      176
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  },
+  {
+    "id": "floor",
+    "path": "assets/candidates/round2/native/floor.png",
+    "source": "assets/candidates/round2/floor.png",
+    "raw_canvas": [
+      1254,
+      1254
+    ],
+    "threshold_bbox": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "crop_size": [
+      1254,
+      1254
+    ],
+    "target": [
+      64,
+      64
+    ],
+    "tolerance": 0,
+    "actual": [
+      64,
+      64
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  },
+  {
+    "id": "wall",
+    "path": "assets/candidates/round2/native/wall.png",
+    "source": "assets/candidates/round2/wall.png",
+    "raw_canvas": [
+      724,
+      2172
+    ],
+    "threshold_bbox": [
+      0,
+      0,
+      724,
+      2172
+    ],
+    "crop_size": [
+      724,
+      2172
+    ],
+    "target": [
+      64,
+      192
+    ],
+    "tolerance": 0,
+    "actual": [
+      64,
+      192
+    ],
+    "approval": "CANDIDATE",
+    "method": "alpha >=128 then crop then proportional nearest to target height; visual edge review pending"
+  }
+]

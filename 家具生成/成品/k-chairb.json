@@ -1,0 +1,29 @@
+{
+ "type": "k_chairb",
+ "body": [
+  52,
+  96
+ ],
+ "target": [
+  54,
+  96
+ ],
+ "pivot": [
+  26,
+  96
+ ],
+ "footprint": [
+  50,
+  22
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-chairb",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  52,
+  102
+ ],
+ "colors": 42
+}

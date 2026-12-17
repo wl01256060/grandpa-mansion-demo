@@ -1,0 +1,571 @@
+{
+  "unit": "native_px",
+  "grid": [
+    64,
+    64
+  ],
+  "wall_height": 224,
+  "projection": {
+    "pitch_deg": 30,
+    "yaw_deg": 0,
+    "roll_deg": 0,
+    "artistic_corrections": "approved only"
+  },
+  "character": {
+    "adult_height": 150,
+    "head_ratio": [
+      2.1,
+      2.5
+    ],
+    "head_height": [
+      60,
+      71
+    ],
+    "width": [
+      64,
+      84
+    ],
+    "standard_head": 67,
+    "canvas": [
+      192,
+      192
+    ],
+    "pivot": [
+      96,
+      176
+    ],
+    "variants": {
+      "tall": 160,
+      "short": 136,
+      "teen": 128,
+      "child": 112
+    }
+  },
+  "architecture": {
+    "wall": [
+      64,
+      224
+    ],
+    "patterned_wall": [
+      128,
+      224
+    ],
+    "side_wall": [
+      32,
+      64
+    ],
+    "corner": [
+      32,
+      224
+    ],
+    "floor": [
+      64,
+      64
+    ],
+    "door": [
+      96,
+      176
+    ],
+    "special_door_widths": [
+      128,
+      192
+    ],
+    "window": [
+      96,
+      96
+    ],
+    "window_sill": 64,
+    "small_window": [
+      64,
+      80,
+      72
+    ],
+    "large_window": [
+      128,
+      128,
+      32
+    ],
+    "scenic_window": [
+      192,
+      128,
+      32
+    ],
+    "full_height_windows": [
+      [
+        128,
+        176,
+        0
+      ],
+      [
+        192,
+        176,
+        0
+      ]
+    ],
+    "baseboard": 12,
+    "top_trim": 16,
+    "half_wall": [
+      64,
+      112
+    ],
+    "main_wall_height": 144,
+    "wainscot_height": 64
+  },
+  "furniture": {
+    "single_bed": {
+      "visible": [
+        96,
+        208
+      ],
+      "footprint": [
+        96,
+        160
+      ],
+      "tolerance": 2
+    },
+    "hospital_bed": {
+      "visible": [
+        122,
+        208
+      ],
+      "footprint": [
+        122,
+        160
+      ],
+      "tolerance": 2
+    },
+    "double_bed": {
+      "visible": [
+        160,
+        208
+      ],
+      "footprint": [
+        160,
+        160
+      ],
+      "tolerance": 2
+    },
+    "luxury_bed": {
+      "visible": [
+        192,
+        224
+      ],
+      "footprint": [
+        192,
+        176
+      ],
+      "tolerance": 2
+    },
+    "bedside": {
+      "visible": [
+        58,
+        88
+      ],
+      "footprint": [
+        58,
+        32
+      ],
+      "tolerance": 2
+    },
+    "wardrobe": {
+      "visible": [
+        96,
+        168
+      ],
+      "footprint": [
+        96,
+        48
+      ],
+      "tolerance": 2
+    },
+    "double_wardrobe": {
+      "visible": [
+        128,
+        168
+      ],
+      "footprint": [
+        128,
+        48
+      ],
+      "tolerance": 2
+    },
+    "vanity": {
+      "visible": [
+        96,
+        144
+      ],
+      "footprint": [
+        96,
+        48
+      ],
+      "tolerance": 2
+    },
+    "drawers": {
+      "visible": [
+        96,
+        112
+      ],
+      "footprint": [
+        96,
+        48
+      ],
+      "tolerance": 2
+    },
+    "monitor": {
+      "visible": [
+        58,
+        128
+      ],
+      "footprint": [
+        58,
+        32
+      ],
+      "tolerance": 2
+    },
+    "iv": {
+      "visible": [
+        50,
+        164
+      ],
+      "footprint": [
+        50,
+        32
+      ],
+      "tolerance": 2
+    },
+    "armchair": {
+      "visible": [
+        92,
+        112
+      ],
+      "footprint": [
+        92,
+        64
+      ],
+      "tolerance": 2
+    },
+    "sofa2": {
+      "visible": [
+        128,
+        96
+      ],
+      "footprint": [
+        128,
+        64
+      ],
+      "tolerance": 2
+    },
+    "sofa3": {
+      "visible": [
+        176,
+        96
+      ],
+      "footprint": [
+        176,
+        64
+      ],
+      "tolerance": 2
+    },
+    "coffee_rect": {
+      "visible": [
+        112,
+        64
+      ],
+      "footprint": [
+        112,
+        48
+      ],
+      "tolerance": 2
+    },
+    "coffee_round": {
+      "visible": [
+        64,
+        64
+      ],
+      "footprint": [
+        64,
+        64
+      ],
+      "tolerance": 2
+    },
+    "tv_stand": {
+      "visible": [
+        128,
+        64
+      ],
+      "footprint": [
+        128,
+        48
+      ],
+      "tolerance": 2
+    },
+    "tv": {
+      "visible": [
+        112,
+        72
+      ],
+      "footprint": null,
+      "tolerance": 2
+    },
+    "lamp": {
+      "visible": [
+        32,
+        160
+      ],
+      "footprint": [
+        32,
+        32
+      ],
+      "tolerance": 2
+    },
+    "plant": {
+      "visible": [
+        48,
+        128
+      ],
+      "footprint": [
+        48,
+        48
+      ],
+      "tolerance": 2
+    },
+    "fireplace": {
+      "visible": [
+        128,
+        144
+      ],
+      "footprint": [
+        128,
+        32
+      ],
+      "tolerance": 2
+    },
+    "desk": {
+      "visible": [
+        128,
+        96
+      ],
+      "footprint": [
+        128,
+        64
+      ],
+      "tolerance": 2
+    },
+    "large_desk": {
+      "visible": [
+        160,
+        112
+      ],
+      "footprint": [
+        160,
+        80
+      ],
+      "tolerance": 2
+    },
+    "chair": {
+      "visible": [
+        64,
+        96
+      ],
+      "footprint": [
+        64,
+        48
+      ],
+      "tolerance": 2
+    },
+    "office_chair": {
+      "visible": [
+        64,
+        112
+      ],
+      "footprint": [
+        64,
+        64
+      ],
+      "tolerance": 2
+    },
+    "bookcase": {
+      "visible": [
+        112,
+        176
+      ],
+      "footprint": [
+        112,
+        48
+      ],
+      "tolerance": 2
+    },
+    "dining4": {
+      "visible": [
+        128,
+        112
+      ],
+      "footprint": [
+        128,
+        96
+      ],
+      "tolerance": 2
+    },
+    "dining6": {
+      "visible": [
+        192,
+        112
+      ],
+      "footprint": [
+        192,
+        96
+      ],
+      "tolerance": 2
+    },
+    "dish_cabinet": {
+      "visible": [
+        128,
+        144
+      ],
+      "footprint": [
+        128,
+        48
+      ],
+      "tolerance": 2
+    },
+    "fridge": {
+      "visible": [
+        80,
+        160
+      ],
+      "footprint": [
+        80,
+        64
+      ],
+      "tolerance": 2
+    },
+    "counter": {
+      "visible": [
+        64,
+        96
+      ],
+      "footprint": [
+        64,
+        64
+      ],
+      "tolerance": 2
+    },
+    "stove": {
+      "visible": [
+        64,
+        96
+      ],
+      "footprint": [
+        64,
+        64
+      ],
+      "tolerance": 2
+    },
+    "wall_cupboard": {
+      "visible": [
+        64,
+        64
+      ],
+      "footprint": null,
+      "tolerance": 2
+    },
+    "washer": {
+      "visible": [
+        64,
+        96
+      ],
+      "footprint": [
+        64,
+        64
+      ],
+      "tolerance": 2
+    },
+    "toilet": {
+      "visible": [
+        48,
+        96
+      ],
+      "footprint": [
+        48,
+        64
+      ],
+      "tolerance": 2
+    },
+    "sink": {
+      "visible": [
+        64,
+        96
+      ],
+      "footprint": [
+        64,
+        48
+      ],
+      "tolerance": 2
+    },
+    "tub": {
+      "visible": [
+        96,
+        176
+      ],
+      "footprint": [
+        96,
+        160
+      ],
+      "tolerance": 2
+    },
+    "shower": {
+      "visible": [
+        96,
+        192
+      ],
+      "footprint": [
+        96,
+        96
+      ],
+      "tolerance": 2
+    }
+  },
+  "props_longest_edge": {
+    "XS": [
+      8,
+      16
+    ],
+    "S": [
+      16,
+      32
+    ],
+    "M": [
+      24,
+      48
+    ],
+    "L": [
+      40,
+      64
+    ],
+    "tolerance": 1
+  },
+  "interaction_heights": {
+    "chair": 48,
+    "sofa": 44,
+    "mattress": 48,
+    "desk": 72,
+    "dining": 72,
+    "counter": 80,
+    "handle": 84,
+    "sink": 80
+  },
+  "gameplay": {
+    "screen": [
+      1920,
+      1080
+    ],
+    "zoom": 1.3,
+    "speed_px_s": 705,
+    "challenge_seconds": 90,
+    "bedroom_grid": [
+      11,
+      7
+    ],
+    "bedroom_door_width": 256
+  }
+}

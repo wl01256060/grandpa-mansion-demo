@@ -1,0 +1,29 @@
+{
+ "type": "k_island",
+ "body": [
+  291,
+  130
+ ],
+ "target": [
+  280,
+  130
+ ],
+ "pivot": [
+  145,
+  130
+ ],
+ "footprint": [
+  276,
+  70
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-island",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  291,
+  136
+ ],
+ "colors": 90
+}

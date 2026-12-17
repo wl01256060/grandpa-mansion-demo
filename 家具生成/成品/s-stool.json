@@ -1,0 +1,29 @@
+{
+ "type": "s_stool",
+ "body": [
+  47,
+  48
+ ],
+ "target": [
+  46,
+  48
+ ],
+ "pivot": [
+  23,
+  48
+ ],
+ "footprint": [
+  40,
+  18
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-stool",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  47,
+  54
+ ],
+ "colors": 32
+}

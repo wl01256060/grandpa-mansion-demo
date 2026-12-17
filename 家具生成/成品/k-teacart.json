@@ -1,0 +1,29 @@
+{
+ "type": "k_teacart",
+ "body": [
+  101,
+  92
+ ],
+ "target": [
+  110,
+  92
+ ],
+ "pivot": [
+  50,
+  92
+ ],
+ "footprint": [
+  104,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-teacart",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  101,
+  98
+ ],
+ "colors": 82
+}

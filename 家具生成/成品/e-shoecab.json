@@ -1,0 +1,29 @@
+{
+ "type": "e_shoecab",
+ "body": [
+  42,
+  170
+ ],
+ "target": [
+  42,
+  170
+ ],
+ "pivot": [
+  21,
+  170
+ ],
+ "footprint": [
+  39,
+  150
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e-shoecab",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  42,
+  176
+ ],
+ "colors": 60
+}

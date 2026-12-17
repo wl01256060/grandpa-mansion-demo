@@ -1,0 +1,26 @@
+{
+ "type": "painting_l",
+ "body": [
+  159,
+  116
+ ],
+ "target": [
+  168,
+  116
+ ],
+ "pivot": [
+  79,
+  116
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-painting",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  159,
+  116
+ ],
+ "colors": 67
+}

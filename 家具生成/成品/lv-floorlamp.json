@@ -1,0 +1,29 @@
+{
+ "type": "floor_lamp",
+ "body": [
+  46,
+  156
+ ],
+ "target": [
+  46,
+  156
+ ],
+ "pivot": [
+  23,
+  156
+ ],
+ "footprint": [
+  34,
+  18
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-floorlamp",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  46,
+  162
+ ],
+ "colors": 54
+}

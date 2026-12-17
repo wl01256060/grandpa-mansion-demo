@@ -1,0 +1,29 @@
+{
+ "type": "s2_plant",
+ "body": [
+  92,
+  156
+ ],
+ "target": [
+  96,
+  156
+ ],
+ "pivot": [
+  46,
+  156
+ ],
+ "footprint": [
+  62,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-plant",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  92,
+  162
+ ],
+ "colors": 53
+}

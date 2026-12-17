@@ -1,0 +1,29 @@
+{
+ "type": "s_books",
+ "body": [
+  83,
+  64
+ ],
+ "target": [
+  88,
+  64
+ ],
+ "pivot": [
+  41,
+  64
+ ],
+ "footprint": [
+  80,
+  24
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-books",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  83,
+  70
+ ],
+ "colors": 68
+}

@@ -1,0 +1,29 @@
+{
+ "type": "k_sink",
+ "body": [
+  172,
+  112
+ ],
+ "target": [
+  170,
+  112
+ ],
+ "pivot": [
+  86,
+  112
+ ],
+ "footprint": [
+  170,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-sink",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  172,
+  118
+ ],
+ "colors": 69
+}

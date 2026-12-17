@@ -1,0 +1,29 @@
+{
+ "type": "h_jewel",
+ "body": [
+  101,
+  150
+ ],
+ "target": [
+  103,
+  150
+ ],
+ "pivot": [
+  50,
+  150
+ ],
+ "footprint": [
+  99,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "h-jewel",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  101,
+  156
+ ],
+ "colors": 51
+}

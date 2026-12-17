@@ -1,0 +1,26 @@
+# 客廳整間重做 v2（lv2-）：整間房間圖的家具清單（room.py gen living 建置腳本/liv/room_living2.txt lv2-room ...）
+# 不沿用目前客廳的任何家具，每件重新設計；不和廚房、書房、儲藏室、病房重複。不要大面積紅色。側牆不放高櫃。
+# 每行一件英文描述；靠左牆朝右加 @left，靠右牆朝左加 @right。
+# 後牆
+a long low carved walnut media console against the back wall with a slim modern television on top, a pair of small brass speakers and a few photo frames
+a large framed landscape oil painting of misty mountains in a carved gilt-free walnut frame hanging on the back wall above the media console
+two tall back-wall windows with sheer ivory curtains and dusty-blue tied-back drapes, one on each side of the media console
+a long glass aquarium on a carved walnut cabinet stand with green water plants and small orange fish, against the back wall near the right
+a walnut upright piano with a tufted piano bench and an open music book, against the back wall near the left
+# 中間
+a long tufted dusty-blue velvet chesterfield sofa with brass nailhead trim and cream cushions, facing the television, seen from the back
+a rectangular walnut coffee table with a white marble top, a celadon tea set, a plate of mooncakes and a stack of magazines
+a large flat cream and soft blue patterned area rug under the sofa and coffee table
+a cream leather vintage armchair with walnut arms and a knitted throw @left
+a matching cream leather vintage armchair with walnut arms and a small round cushion @right
+a square walnut mahjong table with a green felt top, tiles and dice laid out, and four small walnut chairs around it, in the front left of the room
+a modern cream leather massage chair with a heat pad draped over it, near the front right
+# 小物
+a tall brass floor lamp with a pleated ivory shade beside the sofa
+a large potted kentia palm in a blue-and-white porcelain planter in a corner
+a round carved walnut side table with a brass pocket watch, reading glasses and a small vase
+a plush cat bed with a sleeping ginger cat, a feather cat wand toy and a ceramic food bowl
+a cheerful pile of wrapped gift boxes with ribbons and paper gift bags near the doorway
+# 牆上
+a pair of brass wall sconces with frosted glass shades on the back wall
+a framed popularity award certificate on the back wall

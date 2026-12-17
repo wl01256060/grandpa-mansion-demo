@@ -1,0 +1,29 @@
+{
+ "type": "e_moneytree",
+ "body": [
+  107,
+  170
+ ],
+ "target": [
+  107,
+  170
+ ],
+ "pivot": [
+  53,
+  170
+ ],
+ "footprint": [
+  66,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e-moneytree",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  107,
+  176
+ ],
+ "colors": 72
+}

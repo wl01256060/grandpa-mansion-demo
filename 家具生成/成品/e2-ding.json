@@ -1,0 +1,29 @@
+{
+ "type": "e2_ding",
+ "body": [
+  83,
+  110
+ ],
+ "target": [
+  90,
+  110
+ ],
+ "pivot": [
+  41,
+  110
+ ],
+ "footprint": [
+  70,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-ding",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  83,
+  116
+ ],
+ "colors": 43
+}

@@ -1,0 +1,4 @@
+{"room":[2144,256],"start":[1120,30],
+ "furniture":[["e-vase",300,52,"e_vase"],["e-demilune",600,50,"e_demilune"],["e-vase",900,52,"e_vase"],["e-screen",1420,46,"e_screen"],["e-toad",1760,56,"e_toad"],["e-vase",2110,52,"e_vase"],
+  ["e-bonsai",240,244,"e_bonsai"],["e-lilies",800,240,"e_lilies"],["e-moneytree",1440,246,"e_moneytree"],["e-ship",1950,238,"e_ship"]],
+ "spots":[["客廳門",128,24],["書房門",1984,24],["廚房口",576,238],["入口",1120,238],["儲藏室口",1664,238]]}

@@ -1,0 +1,29 @@
+{
+ "type": "e2_bamboo",
+ "body": [
+  62,
+  170
+ ],
+ "target": [
+  62,
+  170
+ ],
+ "pivot": [
+  31,
+  170
+ ],
+ "footprint": [
+  34,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-bamboo",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  62,
+  176
+ ],
+ "colors": 64
+}

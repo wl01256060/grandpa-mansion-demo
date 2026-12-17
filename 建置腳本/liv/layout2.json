@@ -1,0 +1,11 @@
+{"room": [1024, 448], "start": [480, 400],
+ "furniture": [
+  ["lv2-piano", 129, 20, "lv2_piano"], ["lv2-bench", 134, 74, "lv2_bench"], ["lv2-console", 519, 20, "lv2_console"], ["lv2-aquarium", 951, 22, "lv2_aquarium"],
+  ["lv2-coffee", 523, 140, "lv2_coffee"], ["lv2-sofa", 528, 250, "lv2_sofa"],
+  ["lv2-armchair", 205, 196, "lv2_armchair_side"], ["lv2-armchair2", 838, 188, "lv2_armchair_side"],
+  ["lv2-lamp", 724, 244, "lv2_lamp"], ["lv2-sidetable", 312, 236, "lv2_sidetable"], ["lv2-palm", 58, 214, "lv2_palm"],
+  ["lv2-mahjong", 158, 432, "lv2_mahjong"], ["lv2-massage", 934, 332, "lv2_massage"],
+  ["lv2-catbed", 668, 350, "lv2_catbed"], ["lv2-gifts", 752, 426, "lv2_gifts"]
+ ],
+ "spots": [["收藏公仔",400,70],["老爵士唱片",230,70],["機上盒遙控器",660,124],["陳年老酒",760,70],["全家福相框",600,70],["圍巾",226,250],
+  ["骰子",300,400],["熱敷墊",850,370],["魚飼料",951,70],["舊懷錶",312,282],["人氣獎狀",855,70],["逗貓棒",590,380]]}

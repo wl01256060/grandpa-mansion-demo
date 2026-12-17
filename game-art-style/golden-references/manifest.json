@@ -1,0 +1,420 @@
+[
+  {
+    "id": "bed",
+    "path": "golden-references/bed.png",
+    "canvas": [
+      132,
+      208
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      132,
+      208
+    ],
+    "sha256": "54f1ac1bc77c8c3696109c53350224963e1d9ddf6d808b7c3602a886eed0a460",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "blanket",
+    "path": "golden-references/blanket.png",
+    "canvas": [
+      126,
+      101
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      126,
+      101
+    ],
+    "sha256": "05e241555bae181f3d66a95daffe103f50b0f0900185450651daa3589f33c294",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "player-up",
+    "path": "golden-references/player-up.png",
+    "canvas": [
+      69,
+      150
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      69,
+      150
+    ],
+    "sha256": "6e2bd30b382ad70db88ed870be50c808271f09a5f6a6337801337d12f0edd828",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "portrait",
+    "path": "golden-references/portrait.png",
+    "canvas": [
+      83,
+      67
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      83,
+      67
+    ],
+    "sha256": "a2e2b2097df2bb6b109d5717fb0f768cbac80e6bc80027d5a48c7133eb41ccb8",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "player-right",
+    "path": "golden-references/player-right.png",
+    "canvas": [
+      71,
+      150
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      71,
+      150
+    ],
+    "sha256": "f32f990e26b143a1bbb99a89a015c043dc421e7c6a06faade17fb7f9092c777c",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "monitor",
+    "path": "golden-references/monitor.png",
+    "canvas": [
+      69,
+      130
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      69,
+      130
+    ],
+    "sha256": "0596443a32994fca93da55a4eaac3ea6c821d0d66ab359bf3eb57c88c6f3c0f4",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "light-chair",
+    "path": "golden-references/light-chair.png",
+    "canvas": [
+      105,
+      119
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      105,
+      119
+    ],
+    "sha256": "5acc439e69d11a7633be9a3eb4aa6b905cf5a78fb3ec1bb59a784f40f0ba9356",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "player-left",
+    "path": "golden-references/player-left.png",
+    "canvas": [
+      71,
+      150
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      71,
+      150
+    ],
+    "sha256": "93a015c09f968a86256e146e2adfdc04e4d9b8355d77a33369a5b4dd5be4976a",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "bookcase",
+    "path": "golden-references/bookcase.png",
+    "canvas": [
+      130,
+      179
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      130,
+      179
+    ],
+    "sha256": "236098bd6d4cbb0068c5a115303cb3bea2d37780a9628f23a08cb3f890ad344d",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "blue-chair",
+    "path": "golden-references/blue-chair.png",
+    "canvas": [
+      102,
+      126
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      102,
+      126
+    ],
+    "sha256": "feb475eb67902a5f087e193bd9fc08ac01cf48401eb119d34eb3e8b426e48035",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "plant",
+    "path": "golden-references/plant.png",
+    "canvas": [
+      147,
+      189
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      147,
+      189
+    ],
+    "sha256": "81c8b643362f3bf2607104c5ef1c26d3e1b43c7aceb258ed463234c9f9b7a4d6",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "lawyer",
+    "path": "golden-references/lawyer.png",
+    "canvas": [
+      69,
+      150
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      69,
+      150
+    ],
+    "sha256": "5399c22a29a195247798580a9837a149489ca17a95dddc26bdd3e64e7fd46be0",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "grandpa",
+    "path": "golden-references/grandpa.png",
+    "canvas": [
+      104,
+      70
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      104,
+      70
+    ],
+    "sha256": "ca10bbd7b53ad9fd5f80a73ff46fa4b55d4d3921537b74e7970b7e04b781cc5b",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "nightstand",
+    "path": "golden-references/nightstand.png",
+    "canvas": [
+      69,
+      112
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      69,
+      112
+    ],
+    "sha256": "30575ddd5d577a1bf65c86ae77565d511ea5c9e2c0579e12614dc89abe61699a",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "lamp",
+    "path": "golden-references/lamp.png",
+    "canvas": [
+      51,
+      155
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      51,
+      155
+    ],
+    "sha256": "33f43b75de991bf817766b6aa986903cb9ec9ede02f80934dd96e164ffc65bd2",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "rug",
+    "path": "golden-references/rug.png",
+    "canvas": [
+      232,
+      144
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      232,
+      144
+    ],
+    "sha256": "61c62b183229747de0c711df03a1c27708024aa6b5ba9e9aaa8adc05eaa8a2e1",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "side-table",
+    "path": "golden-references/side-table.png",
+    "canvas": [
+      64,
+      106
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      64,
+      106
+    ],
+    "sha256": "04d7c217ba960099ddde88f34eb5ddc7b71b3134f220f987aea1782155b58ce9",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "iv",
+    "path": "golden-references/iv.png",
+    "canvas": [
+      69,
+      160
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      69,
+      160
+    ],
+    "sha256": "cbc772cd049e51b45421bb3f3a30f4ac25c53a47e358aa997a63a2cb70d69e2c",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "player-down",
+    "path": "golden-references/player-down.png",
+    "canvas": [
+      70,
+      150
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      70,
+      150
+    ],
+    "sha256": "16b937bdfaa57ee292ac1577f7ac37dd1f523da9a07ed0e04fbb265c241614b5",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "clock",
+    "path": "golden-references/clock.png",
+    "canvas": [
+      58,
+      172
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      58,
+      172
+    ],
+    "sha256": "805503c5e1acaafe4d3b9a6963096ec12962f17bb1b2944435ab2225ec5f9c77",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "dresser",
+    "path": "golden-references/dresser.png",
+    "canvas": [
+      134,
+      117
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      134,
+      117
+    ],
+    "sha256": "9df85d93fdd8eec5ee0c022e6e07622e77f7ba0d14e4406b78f5a3022db9be8e",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  },
+  {
+    "id": "sconce",
+    "path": "golden-references/sconce.png",
+    "canvas": [
+      72,
+      83
+    ],
+    "alpha_bbox": [
+      0,
+      0,
+      72,
+      83
+    ],
+    "sha256": "ee22ee338ae135be519e03a00f5b22f9b6fa5b5d62ee49cf8b77bd48c5343b8b",
+    "status": "STYLE_REFERENCE_ONLY",
+    "pivot": null,
+    "footprint": null,
+    "source": "v14 demo extraction from previous skill"
+  }
+]

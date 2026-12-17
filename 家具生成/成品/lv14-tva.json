@@ -1,0 +1,31 @@
+{
+ "type": "tv_side",
+ "body": [
+  68,
+  300
+ ],
+ "target": [
+  96,
+  300
+ ],
+ "pivot": [
+  34,
+  300
+ ],
+ "footprint": [
+  66,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv14-tva",
+ "status": "REVIEW",
+ "warnings": [
+  "寬 68px，目標 96px（-29%）。重生時註明整體寬高比 96:300"
+ ],
+ "size": [
+  68,
+  306
+ ],
+ "colors": 72
+}

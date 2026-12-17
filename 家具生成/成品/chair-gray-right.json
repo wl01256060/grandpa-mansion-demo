@@ -1,0 +1,29 @@
+{
+ "type": "armchair_turned",
+ "body": [
+  107,
+  122
+ ],
+ "target": [
+  106,
+  122
+ ],
+ "pivot": [
+  53,
+  122
+ ],
+ "footprint": [
+  92,
+  60
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "chair-gray-right",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  107,
+  128
+ ],
+ "colors": 61
+}

@@ -1,0 +1,29 @@
+{
+ "type": "e_screen",
+ "body": [
+  216,
+  170
+ ],
+ "target": [
+  220,
+  170
+ ],
+ "pivot": [
+  108,
+  170
+ ],
+ "footprint": [
+  210,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e-screen",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  216,
+  176
+ ],
+ "colors": 63
+}

@@ -1,0 +1,29 @@
+{
+ "type": "bin",
+ "body": [
+  45,
+  60
+ ],
+ "target": [
+  48,
+  60
+ ],
+ "pivot": [
+  22,
+  60
+ ],
+ "footprint": [
+  40,
+  20
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv8-trash",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  45,
+  66
+ ],
+ "colors": 53
+}

@@ -1,0 +1,26 @@
+{
+ "type": "h_lamp",
+ "body": [
+  65,
+  60
+ ],
+ "target": [
+  61,
+  60
+ ],
+ "pivot": [
+  32,
+  60
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "h-lamp",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  65,
+  60
+ ],
+ "colors": 39
+}

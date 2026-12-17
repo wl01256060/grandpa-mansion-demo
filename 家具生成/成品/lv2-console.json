@@ -1,0 +1,29 @@
+{
+ "type": "lv2_console",
+ "body": [
+  354,
+  120
+ ],
+ "target": [
+  330,
+  120
+ ],
+ "pivot": [
+  177,
+  120
+ ],
+ "footprint": [
+  326,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-console",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  354,
+  126
+ ],
+ "colors": 86
+}

@@ -1,0 +1,29 @@
+{
+ "type": "k_stove",
+ "body": [
+  123,
+  112
+ ],
+ "target": [
+  140,
+  112
+ ],
+ "pivot": [
+  61,
+  112
+ ],
+ "footprint": [
+  140,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-stove",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  123,
+  118
+ ],
+ "colors": 95
+}

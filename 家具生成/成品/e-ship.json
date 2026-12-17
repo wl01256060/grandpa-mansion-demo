@@ -1,0 +1,29 @@
+{
+ "type": "e_ship",
+ "body": [
+  132,
+  150
+ ],
+ "target": [
+  150,
+  150
+ ],
+ "pivot": [
+  66,
+  150
+ ],
+ "footprint": [
+  130,
+  44
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e-ship",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  132,
+  156
+ ],
+ "colors": 55
+}

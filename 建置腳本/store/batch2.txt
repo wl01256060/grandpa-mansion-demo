@@ -1,0 +1,5 @@
+g-wardrobe|g_wardrobe|box|--side|a tall antique camphor wood wardrobe standing against the right wall, seen exactly from its side, its front doors facing LEFT toward the room: the narrow side panel and the edge of the front with brass handles on the left edge, carved crown top, short legs; pure side elevation, no perspective
+g-horse|g_horse|box||an antique carved wooden rocking horse in pure side profile, its head facing RIGHT, painted in faded cream with a dark brown mane and a worn leather saddle, on curved wooden rockers, a little dusty
+g-jars|g_jars|round||a cluster of three old brown glazed ceramic wine jars of different sizes, sealed with cloth and clay lids tied with twine, slightly dusty
+g-crates|g_crates|box||two stacked wooden shipping crates for antiques seen from the front, pale pine slats with nails and rope handles, straw packing sticking out of the gaps, a blue-and-white porcelain vase neck peeking out of the open top crate
+g-rugs|g_rugs|round||two or three rolled-up oriental carpets tied with twine standing upright leaning together, in faded indigo, cream and muted jade patterns

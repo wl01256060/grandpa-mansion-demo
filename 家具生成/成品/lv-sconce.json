@@ -1,0 +1,26 @@
+{
+ "type": "sconce_l",
+ "body": [
+  29,
+  64
+ ],
+ "target": [
+  30,
+  64
+ ],
+ "pivot": [
+  14,
+  64
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-sconce",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  29,
+  64
+ ],
+ "colors": 47
+}

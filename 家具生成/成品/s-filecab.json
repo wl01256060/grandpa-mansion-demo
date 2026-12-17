@@ -1,0 +1,29 @@
+{
+ "type": "s_filecab",
+ "body": [
+  58,
+  162
+ ],
+ "target": [
+  58,
+  162
+ ],
+ "pivot": [
+  29,
+  162
+ ],
+ "footprint": [
+  64,
+  28
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-filecab",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  58,
+  168
+ ],
+ "colors": 53
+}

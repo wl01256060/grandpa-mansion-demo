@@ -1,0 +1,308 @@
+[
+  {
+    "id": "grandpa-room",
+    "path": "bedroom-refs/grandpa-approved-room.png",
+    "status": "APPROVED_SCENE_REFERENCE",
+    "scope": "grandpa-bedroom only",
+    "allowed_reference_roles": [
+      "design"
+    ]
+  },
+  {
+    "id": "grandpa-sprites",
+    "path": "bedroom-refs/grandpa-approved-sprites.png",
+    "status": "APPROVED_STYLE_REFERENCE",
+    "scope": "grandpa-bedroom; isolated crops for cross-scene style",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-male",
+    "path": "assets/candidates/round2/male.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-female",
+    "path": "assets/candidates/round2/female.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-desk",
+    "path": "assets/candidates/round2/desk.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-sofa",
+    "path": "assets/candidates/round2/sofa.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-bookcase",
+    "path": "assets/candidates/round2/bookcase.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-floor",
+    "path": "assets/candidates/round2/floor.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-wall",
+    "path": "assets/candidates/round2/wall.png",
+    "status": "CANDIDATE",
+    "scope": "style comparison only; native geometry not approved",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "round2-scene",
+    "path": "assets/candidates/round2-scene.png",
+    "status": "CONCEPT_ONLY",
+    "scope": "not native geometry or actual assembly",
+    "allowed_reference_roles": [
+      "design"
+    ]
+  },
+  {
+    "id": "style-board",
+    "path": "assets/candidates/style-board.png",
+    "status": "STYLE_DIRECTION_ONLY",
+    "scope": "not native geometry or actual assembly",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-bed",
+    "path": "golden-references/bed.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-blanket",
+    "path": "golden-references/blanket.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-player-up",
+    "path": "golden-references/player-up.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-portrait",
+    "path": "golden-references/portrait.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-player-right",
+    "path": "golden-references/player-right.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-monitor",
+    "path": "golden-references/monitor.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-light-chair",
+    "path": "golden-references/light-chair.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-player-left",
+    "path": "golden-references/player-left.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-bookcase",
+    "path": "golden-references/bookcase.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-blue-chair",
+    "path": "golden-references/blue-chair.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-plant",
+    "path": "golden-references/plant.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-lawyer",
+    "path": "golden-references/lawyer.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-grandpa",
+    "path": "golden-references/grandpa.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-nightstand",
+    "path": "golden-references/nightstand.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-lamp",
+    "path": "golden-references/lamp.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-rug",
+    "path": "golden-references/rug.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-side-table",
+    "path": "golden-references/side-table.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-iv",
+    "path": "golden-references/iv.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-player-down",
+    "path": "golden-references/player-down.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-clock",
+    "path": "golden-references/clock.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-dresser",
+    "path": "golden-references/dresser.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  },
+  {
+    "id": "golden-sconce",
+    "path": "golden-references/sconce.png",
+    "status": "STYLE_REFERENCE_ONLY",
+    "allowed_reference_roles": [
+      "style",
+      "material"
+    ]
+  }
+]

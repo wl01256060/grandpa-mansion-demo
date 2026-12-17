@@ -1,0 +1,29 @@
+{
+ "type": "k_fridge",
+ "body": [
+  95,
+  180
+ ],
+ "target": [
+  100,
+  180
+ ],
+ "pivot": [
+  47,
+  180
+ ],
+ "footprint": [
+  96,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-fridge",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  95,
+  186
+ ],
+ "colors": 75
+}

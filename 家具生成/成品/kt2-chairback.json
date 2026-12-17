@@ -1,0 +1,29 @@
+{
+ "type": "kt2_chairback",
+ "body": [
+  71,
+  118
+ ],
+ "target": [
+  72,
+  118
+ ],
+ "pivot": [
+  35,
+  118
+ ],
+ "footprint": [
+  56,
+  24
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-chairback",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  71,
+  124
+ ],
+ "colors": 56
+}

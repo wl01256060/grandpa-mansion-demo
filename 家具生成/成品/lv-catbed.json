@@ -1,0 +1,29 @@
+{
+ "type": "cat_bed",
+ "body": [
+  74,
+  52
+ ],
+ "target": [
+  74,
+  52
+ ],
+ "pivot": [
+  37,
+  52
+ ],
+ "footprint": [
+  66,
+  28
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-catbed",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  74,
+  58
+ ],
+ "colors": 63
+}

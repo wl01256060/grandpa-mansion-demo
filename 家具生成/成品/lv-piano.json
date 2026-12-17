@@ -1,0 +1,29 @@
+{
+ "type": "piano_upright",
+ "body": [
+  140,
+  140
+ ],
+ "target": [
+  140,
+  140
+ ],
+ "pivot": [
+  70,
+  140
+ ],
+ "footprint": [
+  156,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-piano",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  140,
+  146
+ ],
+ "colors": 77
+}

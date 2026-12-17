@@ -1,0 +1,26 @@
+{
+ "type": "k_spice",
+ "body": [
+  88,
+  66
+ ],
+ "target": [
+  90,
+  66
+ ],
+ "pivot": [
+  44,
+  66
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-spice",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  88,
+  66
+ ],
+ "colors": 67
+}

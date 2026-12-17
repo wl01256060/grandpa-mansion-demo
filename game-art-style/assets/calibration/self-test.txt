@@ -1,0 +1,1 @@
+PASS: six modules; dimension negative, partial alpha negative, known pixel group, tile seam, candidate rejection, atlas roundtrip, native assembly, scale rejection

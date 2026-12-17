@@ -1,0 +1,26 @@
+{
+ "type": "s2_sconce",
+ "body": [
+  72,
+  66
+ ],
+ "target": [
+  72,
+  66
+ ],
+ "pivot": [
+  36,
+  66
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-sconce",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  72,
+  66
+ ],
+ "colors": 44
+}

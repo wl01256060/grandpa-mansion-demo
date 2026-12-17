@@ -1,0 +1,175 @@
+{
+  "status": "TEMPLATE_NOT_APPROVED",
+  "asset": {
+    "id": "FUR_DESK_001",
+    "class": "desk",
+    "visible_target": [
+      128,
+      96
+    ],
+    "visible_measured": null,
+    "tolerance": 2,
+    "footprint": [
+      128,
+      64
+    ],
+    "pivot": null,
+    "offset": null,
+    "orientation": "front",
+    "interaction_height": 72,
+    "collider": null,
+    "interaction_point": null,
+    "interaction_area": null,
+    "occlusion": null,
+    "detail": "L2",
+    "scene_id": null,
+    "materials": [],
+    "palette": [],
+    "states": [
+      "Default"
+    ],
+    "fixed_decor": [],
+    "attachments": [],
+    "source": null,
+    "revision": 1,
+    "reference_ids": [],
+    "approval": "CANDIDATE",
+    "qa": {}
+  },
+  "character": {
+    "id": null,
+    "height": 150,
+    "head_landmarks": null,
+    "canvas": [
+      192,
+      192
+    ],
+    "pivot": [
+      96,
+      176
+    ],
+    "traits": {},
+    "palette": [],
+    "directions": [],
+    "expressions": [],
+    "outfits": [],
+    "poses": [],
+    "revision": 1,
+    "approval": "CANDIDATE"
+  },
+  "scene": {
+    "id": null,
+    "purpose": null,
+    "grid_size": [
+      10,
+      8
+    ],
+    "tile_size": [
+      64,
+      64
+    ],
+    "wall_height": 224,
+    "projection": 30,
+    "wall_mode": "cutaway",
+    "density": "L2",
+    "exits": [],
+    "assets": [],
+    "layout": [],
+    "references": [],
+    "revision": 1,
+    "approval": "CANDIDATE"
+  },
+  "color": {
+    "scene_id": null,
+    "primary": [],
+    "secondary": [],
+    "accent": [],
+    "materials": [],
+    "saturation": null,
+    "outline": null,
+    "background_priority": "low"
+  },
+  "lighting": {
+    "scene_id": null,
+    "base_direction": "upper_left",
+    "contrast": "medium",
+    "shadow_rgba": [
+      0,
+      0,
+      0,
+      77
+    ],
+    "ambient": null,
+    "states": [],
+    "local_lights": [],
+    "fx": []
+  },
+  "example_palettes_unapproved": {
+    "walnut": [
+      "#3D2923",
+      "#624332",
+      "#916344",
+      "#B88A59",
+      "#DAB583"
+    ],
+    "oak": [
+      "#67513D",
+      "#937550",
+      "#B99A6D",
+      "#D6BC91",
+      "#EEE0BC"
+    ],
+    "olive": [
+      "#343C2A",
+      "#505A35",
+      "#78804B",
+      "#A5A66C"
+    ],
+    "burgundy": [
+      "#40262E",
+      "#713740",
+      "#A04F59",
+      "#CC777B"
+    ],
+    "brass": [
+      "#594025",
+      "#95632D",
+      "#C59445",
+      "#E8BE68",
+      "#FFE5A2"
+    ],
+    "steel": [
+      "#363F47",
+      "#626F79",
+      "#939EA5",
+      "#C3CDD0",
+      "#EEF1EA"
+    ],
+    "leather": [
+      "#392823",
+      "#644234",
+      "#976449",
+      "#BE8A66",
+      "#DAB18B"
+    ],
+    "ceramic": [
+      "#84786C",
+      "#B7A89A",
+      "#E0D3C0",
+      "#FFF3DF"
+    ],
+    "stone": [
+      "#6C665F",
+      "#938A7D",
+      "#BEB4A4",
+      "#DBD3C6",
+      "#F1EBDE"
+    ],
+    "glass": [
+      "#3E5964",
+      "#668794",
+      "#9DBBC4",
+      "#D9E9E9"
+    ]
+  }
+}

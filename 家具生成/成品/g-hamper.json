@@ -1,0 +1,29 @@
+{
+ "type": "g_hamper",
+ "body": [
+  103,
+  78
+ ],
+ "target": [
+  110,
+  78
+ ],
+ "pivot": [
+  51,
+  78
+ ],
+ "footprint": [
+  104,
+  32
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-hamper",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  103,
+  84
+ ],
+ "colors": 55
+}

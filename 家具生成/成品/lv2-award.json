@@ -1,0 +1,26 @@
+{
+ "type": "lv2_award",
+ "body": [
+  46,
+  60
+ ],
+ "target": [
+  52,
+  60
+ ],
+ "pivot": [
+  23,
+  60
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-award",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  46,
+  60
+ ],
+ "colors": 45
+}

@@ -1,0 +1,29 @@
+{
+ "type": "g_shelf",
+ "body": [
+  87,
+  170
+ ],
+ "target": [
+  100,
+  170
+ ],
+ "pivot": [
+  43,
+  170
+ ],
+ "footprint": [
+  96,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-shelf",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  87,
+  176
+ ],
+ "colors": 78
+}

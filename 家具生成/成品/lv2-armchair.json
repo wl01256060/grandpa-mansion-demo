@@ -1,0 +1,29 @@
+{
+ "type": "lv2_armchair_side",
+ "body": [
+  101,
+  140
+ ],
+ "target": [
+  90,
+  140
+ ],
+ "pivot": [
+  50,
+  140
+ ],
+ "footprint": [
+  80,
+  70
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-armchair",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  101,
+  146
+ ],
+ "colors": 59
+}

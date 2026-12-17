@@ -1,0 +1,29 @@
+{
+ "type": "lv2_gifts",
+ "body": [
+  158,
+  92
+ ],
+ "target": [
+  160,
+  92
+ ],
+ "pivot": [
+  79,
+  92
+ ],
+ "footprint": [
+  150,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-gifts",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  158,
+  98
+ ],
+ "colors": 83
+}

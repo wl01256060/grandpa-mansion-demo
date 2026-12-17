@@ -1,0 +1,31 @@
+{
+ "type": "coffee_deep",
+ "body": [
+  144,
+  146
+ ],
+ "target": [
+  110,
+  146
+ ],
+ "pivot": [
+  72,
+  146
+ ],
+ "footprint": [
+  104,
+  46
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv8-coffeea",
+ "status": "REVIEW",
+ "warnings": [
+  "寬 144px，目標 110px（+31%）。重生時註明整體寬高比 110:146"
+ ],
+ "size": [
+  144,
+  152
+ ],
+ "colors": 82
+}

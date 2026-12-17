@@ -1,0 +1,29 @@
+{
+ "type": "tv_side",
+ "body": [
+  58,
+  300
+ ],
+ "target": [
+  58,
+  300
+ ],
+ "pivot": [
+  29,
+  300
+ ],
+ "footprint": [
+  55,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv17-tv",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  58,
+  306
+ ],
+ "colors": 57
+}

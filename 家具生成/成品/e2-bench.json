@@ -1,0 +1,29 @@
+{
+ "type": "e2_bench",
+ "body": [
+  193,
+  84
+ ],
+ "target": [
+  193,
+  84
+ ],
+ "pivot": [
+  96,
+  84
+ ],
+ "footprint": [
+  179,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-bench",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  193,
+  90
+ ],
+ "colors": 48
+}

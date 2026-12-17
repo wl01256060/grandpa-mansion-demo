@@ -1,0 +1,29 @@
+{
+ "type": "kt2_crocks",
+ "body": [
+  102,
+  100
+ ],
+ "target": [
+  102,
+  100
+ ],
+ "pivot": [
+  51,
+  100
+ ],
+ "footprint": [
+  94,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-crocks",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  102,
+  106
+ ],
+ "colors": 72
+}

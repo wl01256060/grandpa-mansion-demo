@@ -1,0 +1,31 @@
+{
+ "type": "coffee_deep",
+ "body": [
+  80,
+  176
+ ],
+ "target": [
+  112,
+  176
+ ],
+ "pivot": [
+  40,
+  176
+ ],
+ "footprint": [
+  104,
+  46
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv10-coffeeb",
+ "status": "REVIEW",
+ "warnings": [
+  "寬 80px，目標 112px（-29%）。重生時註明整體寬高比 112:176"
+ ],
+ "size": [
+  80,
+  182
+ ],
+ "colors": 76
+}

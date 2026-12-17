@@ -1,0 +1,29 @@
+{
+ "type": "s_guestchair",
+ "body": [
+  71,
+  86
+ ],
+ "target": [
+  62,
+  86
+ ],
+ "pivot": [
+  35,
+  86
+ ],
+ "footprint": [
+  54,
+  22
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-guestchair",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  71,
+  92
+ ],
+ "colors": 33
+}

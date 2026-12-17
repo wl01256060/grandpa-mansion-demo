@@ -1,0 +1,29 @@
+{
+ "type": "kt2_chairfront",
+ "body": [
+  62,
+  118
+ ],
+ "target": [
+  72,
+  118
+ ],
+ "pivot": [
+  31,
+  118
+ ],
+ "footprint": [
+  56,
+  24
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-chairfront",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  62,
+  124
+ ],
+ "colors": 40
+}

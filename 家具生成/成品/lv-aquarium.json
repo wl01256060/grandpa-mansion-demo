@@ -1,0 +1,29 @@
+{
+ "type": "aquarium",
+ "body": [
+  109,
+  124
+ ],
+ "target": [
+  114,
+  124
+ ],
+ "pivot": [
+  54,
+  124
+ ],
+ "footprint": [
+  106,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-aquarium",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  109,
+  130
+ ],
+ "colors": 73
+}

@@ -1,0 +1,20 @@
+s-bookcase|s_bookcase|box|a large tall built-in bookcase in deep walnut seen straight from the front, carved crown top with brass trim, shelves full of old hardcover books in muted green, brown and ivory spines, a few books lying flat, a small brass clock and a ceramic vase on the shelves; on one lower shelf one book sits slightly pulled out as if hiding something behind it; closed panel doors at the bottom
+s-scrolljar|s_scrolljar|round|a tall blue-and-white porcelain floor jar holding several rolled paper calligraphy scrolls with wooden ends sticking out
+s-window|s_window|none|a tall window set into a wall seen straight from the front, dark walnut frame with small panes, soft daylight and green trees outside, heavy deep forest green velvet drapes gathered at both sides with brass tie-backs, a walnut pelmet on top
+s-sconce|s_sconce|none|a single aged brass wall sconce lamp seen from the front, small frosted glass tulip shade glowing warm
+s-scroll|s_scroll|none|a horizontal framed Chinese ink landscape painting of misty mountains, pine trees and a small boat on a river, ivory silk mounting with a thin dark walnut frame, a small faded seal mark with no readable characters
+s-glasscase|s_glasscase|box|a tall deep walnut bookcase with glass doors seen from the front, brass handles, inside neat rows of leather-bound books, a few framed photos, a trophy and a jade ornament; lower solid drawers
+s-safe|s_safe|box|an old heavy iron safe seen from the front, dark charcoal green paint with gold pinstripe trim, a brass combination dial and a brass handle, small brass feet
+s-bosschair|s_bosschair|box|a large executive office chair seen from the front, tufted caramel brown leather with brass nailhead trim, high back, padded armrests, swivel base with castors
+s-desk|s_desk|box|a large executive writing desk in deep walnut seen from the front and slightly from above so the top is visible, carved drawer fronts with brass pulls on both pedestals, a green leather inlay on top; on the top casually placed: a brass banker's lamp with a green glass shade, a stack of documents and letters, a fountain pen in a pen stand, a small framed family photo and a cup of tea
+s-guestchair|s_guestchair|box|a single armchair seen from the BACK, deep walnut frame, caramel brown leather upholstered back with brass nailhead trim, short legs
+s-chess|s_chess|box|a square deep walnut games table seen from the front with the top visible, a Chinese chess xiangqi board on top with round wooden pieces in the middle of a game, a small teacup and a teapot at one corner
+s-stool|s_stool|box|a small round deep walnut stool with a short caramel leather cushion seat, seen from the front
+s-filecab|s_filecab|box|a tall narrow deep walnut filing cabinet seen from the front with four drawers, brass label holders and pulls, one drawer slightly open with folders sticking out, a small potted cactus on top
+s-birdcage|s_birdcage|round|a tall brass birdcage stand: a round domed brass birdcage hanging from a hook on a slim brass pole stand with a round base, a small yellow canary perched inside, a tiny water dish
+s-readchair|s_readchair|box|a wingback reading armchair seen from the front, deep forest green velvet with button tufting, deep walnut legs, a folded ivory knitted throw blanket over one arm, an open book left on the seat
+s-sidetable|s_sidetable|box|a small round deep walnut side table seen from the front, on top a pair of reading glasses, a small stack of two books and a cup of tea
+s-lamp|s_lamp|round|a tall aged brass floor lamp seen from the front with a dark forest green glass dome shade glowing warm, slim pole, round weighted base
+s-plant|s_plant|round|a lush lucky money tree plant with braided trunk and round green leaves in a large dark green glazed ceramic pot
+s-bin|s_bin|round|a woven rattan wastepaper basket with a few crumpled paper balls inside, and a small stack of old folded newspapers with no readable letters on the floor beside it
+s-books|s_books|round|a casual pile of old books and bundled old letters stacked on the floor, tied with string, a magnifying glass on top, no readable letters

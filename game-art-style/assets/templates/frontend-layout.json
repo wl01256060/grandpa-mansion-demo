@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "status": "CANDIDATE_TEMPLATE",
+  "scene_id": "grandpa-bedroom",
+  "coordinate_system": {
+    "unit": "native_px",
+    "origin": "top_left",
+    "x": "right",
+    "y": "down",
+    "rect": "xywh"
+  },
+  "canvas": [
+    704,
+    672
+  ],
+  "floor": {
+    "xy": [
+      0,
+      224
+    ],
+    "grid": [
+      11,
+      7
+    ],
+    "tile": [
+      64,
+      64
+    ]
+  },
+  "wall_height": 224,
+  "camera": {
+    "screen": [
+      1920,
+      1080
+    ],
+    "zoom": 1.3
+  },
+  "player": {
+    "visible_height": 150,
+    "speed_px_s": 705,
+    "spawn": null
+  },
+  "challenge_seconds": 90,
+  "doors": [
+    {
+      "id": "entry",
+      "clear_width": 256,
+      "rect": null
+    }
+  ],
+  "objects": [
+    {
+      "id": "bed",
+      "asset_id": "hospital_bed",
+      "path": null,
+      "canvas": null,
+      "visible_bbox": null,
+      "target_visible": [
+        122,
+        208
+      ],
+      "xy": null,
+      "pivot": null,
+      "anchor": null,
+      "footprint": null,
+      "collider": null,
+      "interaction": null,
+      "layer": "furniture",
+      "sort_y": null,
+      "parent": null,
+      "status": "NOT TESTED"
+    }
+  ]
+}

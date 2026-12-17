@@ -1,0 +1,68 @@
+{
+  "hospital_bed": {
+    "visible": [
+      112,
+      208
+    ],
+    "footprint": [
+      112,
+      160
+    ],
+    "tolerance": 2
+  },
+  "bedside": {
+    "visible": [
+      48,
+      64
+    ],
+    "footprint": [
+      48,
+      32
+    ],
+    "tolerance": 2
+  },
+  "armchair": {
+    "visible": [
+      80,
+      96
+    ],
+    "footprint": [
+      80,
+      64
+    ],
+    "tolerance": 2
+  },
+  "bookcase": {
+    "visible": [
+      96,
+      176
+    ],
+    "footprint": [
+      96,
+      48
+    ],
+    "tolerance": 2
+  },
+  "monitor": {
+    "visible": [
+      48,
+      128
+    ],
+    "footprint": [
+      48,
+      32
+    ],
+    "tolerance": 2
+  },
+  "iv": {
+    "visible": [
+      32,
+      168
+    ],
+    "footprint": [
+      32,
+      32
+    ],
+    "tolerance": 2
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "type": "piano_bench",
+ "body": [
+  63,
+  42
+ ],
+ "target": [
+  60,
+  42
+ ],
+ "pivot": [
+  31,
+  42
+ ],
+ "footprint": [
+  56,
+  22
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-pianobench",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  63,
+  48
+ ],
+ "colors": 29
+}

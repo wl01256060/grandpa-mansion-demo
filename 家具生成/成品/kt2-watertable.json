@@ -1,0 +1,29 @@
+{
+ "type": "kt2_watertable",
+ "body": [
+  80,
+  130
+ ],
+ "target": [
+  90,
+  130
+ ],
+ "pivot": [
+  40,
+  130
+ ],
+ "footprint": [
+  70,
+  30
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-watertable",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  80,
+  136
+ ],
+ "colors": 67
+}

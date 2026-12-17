@@ -1,0 +1,29 @@
+{
+ "type": "radiogram",
+ "body": [
+  105,
+  100
+ ],
+ "target": [
+  106,
+  100
+ ],
+ "pivot": [
+  52,
+  100
+ ],
+ "footprint": [
+  108,
+  28
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv-radiogram",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  105,
+  106
+ ],
+ "colors": 59
+}

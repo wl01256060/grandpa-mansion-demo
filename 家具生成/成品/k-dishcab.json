@@ -1,0 +1,29 @@
+{
+ "type": "k_dishcab",
+ "body": [
+  155,
+  210
+ ],
+ "target": [
+  156,
+  210
+ ],
+ "pivot": [
+  77,
+  210
+ ],
+ "footprint": [
+  164,
+  36
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "k-dishcab",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  155,
+  216
+ ],
+ "colors": 86
+}

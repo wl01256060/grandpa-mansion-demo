@@ -1,0 +1,29 @@
+{
+ "type": "s_chess",
+ "body": [
+  127,
+  122
+ ],
+ "target": [
+  126,
+  122
+ ],
+ "pivot": [
+  63,
+  122
+ ],
+ "footprint": [
+  124,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-chess",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  127,
+  128
+ ],
+ "colors": 53
+}

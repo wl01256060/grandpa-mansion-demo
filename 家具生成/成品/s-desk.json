@@ -1,0 +1,29 @@
+{
+ "type": "s_desk",
+ "body": [
+  239,
+  132
+ ],
+ "target": [
+  256,
+  132
+ ],
+ "pivot": [
+  119,
+  132
+ ],
+ "footprint": [
+  250,
+  52
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s-desk",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  239,
+  138
+ ],
+ "colors": 86
+}

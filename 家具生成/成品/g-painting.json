@@ -1,0 +1,26 @@
+{
+ "type": "g_painting",
+ "body": [
+  97,
+  76
+ ],
+ "target": [
+  110,
+  76
+ ],
+ "pivot": [
+  48,
+  76
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "g-painting",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  97,
+  76
+ ],
+ "colors": 37
+}

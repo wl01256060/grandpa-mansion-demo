@@ -1,0 +1,26 @@
+{
+ "type": "kt2_window",
+ "body": [
+  185,
+  124
+ ],
+ "target": [
+  180,
+  124
+ ],
+ "pivot": [
+  92,
+  124
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-window",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  185,
+  124
+ ],
+ "colors": 105
+}

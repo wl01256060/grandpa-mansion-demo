@@ -1,0 +1,29 @@
+{
+ "type": "s2_humidor",
+ "body": [
+  75,
+  112
+ ],
+ "target": [
+  76,
+  112
+ ],
+ "pivot": [
+  37,
+  112
+ ],
+ "footprint": [
+  70,
+  26
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "s2-humidor",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  75,
+  118
+ ],
+ "colors": 69
+}

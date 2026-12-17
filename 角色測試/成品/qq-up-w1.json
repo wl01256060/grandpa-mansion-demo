@@ -1,0 +1,29 @@
+{
+ "type": "qiqi",
+ "body": [
+  100,
+  150
+ ],
+ "target": [
+  null,
+  150
+ ],
+ "pivot": [
+  96,
+  176
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0.095,
+ "id": "qq-up-w1",
+ "status": "REVIEW",
+ "warnings": [
+  "找不到脖子（長髮？），頭身比未校正，請用 --neck 指定下巴的 y（以去背後人物頂端為 0）",
+  "顏色離色票偏遠（0.095），可能跑色，請看並排圖"
+ ],
+ "size": [
+  192,
+  192
+ ],
+ "colors": 25
+}

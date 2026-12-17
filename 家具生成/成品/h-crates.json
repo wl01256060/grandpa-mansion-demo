@@ -1,0 +1,29 @@
+{
+ "type": "h_crates",
+ "body": [
+  120,
+  115
+ ],
+ "target": [
+  123,
+  115
+ ],
+ "pivot": [
+  60,
+  115
+ ],
+ "footprint": [
+  119,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "h-crates",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  120,
+  121
+ ],
+ "colors": 77
+}
