@@ -1,0 +1,29 @@
+{
+ "type": "kt2_bin_s",
+ "body": [
+  55,
+  131
+ ],
+ "target": [
+  55,
+  131
+ ],
+ "pivot": [
+  27,
+  131
+ ],
+ "footprint": [
+  50,
+  22
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-bin-s",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  55,
+  137
+ ],
+ "colors": 44
+}

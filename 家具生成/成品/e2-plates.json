@@ -1,0 +1,26 @@
+{
+ "type": "e2_plates",
+ "body": [
+  87,
+  96
+ ],
+ "target": [
+  96,
+  96
+ ],
+ "pivot": [
+  43,
+  96
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-plates",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  87,
+  96
+ ],
+ "colors": 56
+}

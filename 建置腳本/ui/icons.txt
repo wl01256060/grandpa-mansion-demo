@@ -1,0 +1,8 @@
+Create ONE image: a game UI ICON SHEET in the same bright, cheerful pixel-art style as the attached game screenshot (warm cream, gold, orange accents, thick dark-brown 2px outlines, soft highlights, light from directly above).
+Solid flat magenta #FF00FF background everywhere between icons (no gradients, no shadows on the background, no frames, no grid lines, no text labels).
+Lay out exactly 20 separate icons on an invisible 5 columns x 4 rows grid, each icon centered in its own cell, all icons about the same size, with wide empty magenta gaps between cells. Nothing may cross into another cell.
+Row 1: a cream desk calendar page with red top binding; a gold pocket stopwatch; a gold crown with small gems; a glossy red heart; a magnifying glass with wooden handle.
+Row 2: a wrapped gift box with cream paper and gold ribbon bow; an empty open cupped hand (meaning "empty-handed"); a cream square keyboard key cap with a bold dark letter E; four rising green signal-strength bars on a single base; an orange rounded tag badge with bold white text "1P".
+Row 3: five round yellow emoji-like mood faces from bad to good: angry (red-faced, frown), annoyed (side-eye), neutral (flat mouth), happy (smile), very happy (big open laugh, closed happy eyes).
+Row 4: four round medal badges with a bold number: gold "1", silver "2", bronze "3", plain cream "4"; then a small gold sparkle star.
+Pixel-art, crisp edges, no anti-aliased blur, no drop shadows outside the icons.

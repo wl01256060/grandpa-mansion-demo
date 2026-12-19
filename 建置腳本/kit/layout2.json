@@ -1,13 +1,172 @@
-{"room": [1024, 448], "start": [420, 420],
- "furniture": [
-  ["kt2-fridge", 80, 20, "kt2_fridge"], ["kt2-sink", 310, 20, "kt2_sink"], ["kt2-stove", 560, 20, "kt2_stove"], ["kt2-hutch", 760, 20, "kt2_hutch"],
-  ["kt2-crocks", 64, 300, "kt2_crocks"], ["kt2-watertable", 972, 310, "kt2_watertable"],
-  ["kt2-island", 330, 232, "kt2_island"], ["kt2-stool", 262, 290, "kt2_stool"], ["kt2-stool", 332, 294, "kt2_stool"], ["kt2-stool", 402, 291, "kt2_stool"],
-  ["kt2-trolley", 790, 180, "kt2_trolley"],
-  ["kt2-chairfront", 600, 338, "kt2_chairfront"], ["kt2-chairfront", 700, 338, "kt2_chairfront"],
-  ["kt2-table", 650, 400, "kt2_table"],
-  ["kt2-chairside", 515, 380, "kt2_chairside"], ["kt2-chairside2", 785, 386, "kt2_chairside"],
-  ["kt2-baskets", 160, 436, "kt2_baskets"], ["kt2-bin", 272, 424, "kt2_bin"]
+{
+ "room": [
+  1024,
+  448
  ],
- "spots": [["炸雞",80,64],["手工餅乾",125,240],["鮮魚湯",310,64],["湯品",560,64],["熱茶",790,224],["空紅包",760,64],
-  ["水果",500,210],["對講機",900,140],["偷改的願望清單",650,290],["保溫瓶",920,260],["過期優惠券",160,380],["礦泉水",340,420]]}
+ "start": [
+  420,
+  420
+ ],
+ "furniture": [
+  [
+   "kt2-fridge",
+   80,
+   20,
+   "kt2_fridge"
+  ],
+  [
+   "kt2-sink",
+   310,
+   20,
+   "kt2_sink"
+  ],
+  [
+   "kt2-stove",
+   560,
+   20,
+   "kt2_stove"
+  ],
+  [
+   "kt2-hutch",
+   760,
+   20,
+   "kt2_hutch"
+  ],
+  [
+   "kt2-crocks",
+   64,
+   300,
+   "kt2_crocks"
+  ],
+  [
+   "kt2-watertable",
+   972,
+   310,
+   "kt2_watertable"
+  ],
+  [
+   "kt2-island",
+   330,
+   232,
+   "kt2_island"
+  ],
+  [
+   "kt2-stool",
+   262,
+   290,
+   "kt2_stool"
+  ],
+  [
+   "kt2-stool",
+   332,
+   294,
+   "kt2_stool"
+  ],
+  [
+   "kt2-stool",
+   402,
+   291,
+   "kt2_stool"
+  ],
+  [
+   "kt2-trolley",
+   790,
+   180,
+   "kt2_trolley"
+  ],
+  [
+   "kt2-chairfront",
+   600,
+   338,
+   "kt2_chairfront"
+  ],
+  [
+   "kt2-chairfront",
+   700,
+   338,
+   "kt2_chairfront"
+  ],
+  [
+   "kt2-table",
+   650,
+   400,
+   "kt2_table"
+  ],
+  [
+   "kt2-chairside",
+   515,
+   380,
+   "kt2_chairside"
+  ],
+  [
+   "kt2-chairside2",
+   785,
+   386,
+   "kt2_chairside"
+  ],
+  [
+   "kt2-baskets",
+   160,
+   436,
+   "kt2_baskets"
+  ],
+  [
+   "kt2-bin",
+   272,
+   424,
+   "kt2_bin"
+  ]
+ ],
+ "spots": [
+  [
+   "對講機",
+   310,
+   20
+  ],
+  [
+   "加了瀉藥的湯",
+   560,
+   20
+  ],
+  [
+   "空紅包",
+   765,
+   20
+  ],
+  [
+   "鮮魚湯",
+   80,
+   20
+  ],
+  [
+   "偷改的願望清單",
+   165,
+   390
+  ],
+  [
+   "鮑魚罐頭",
+   330,
+   150
+  ],
+  [
+   "米缸現金",
+   65,
+   250
+  ],
+  [
+   "陳年普洱茶",
+   975,
+   250
+  ],
+  [
+   "過期營養品",
+   272,
+   400
+  ],
+  [
+   "茶具組",
+   790,
+   130
+  ]
+ ]
+}

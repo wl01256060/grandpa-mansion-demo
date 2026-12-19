@@ -1,0 +1,29 @@
+{
+ "type": "kt2_sink_s",
+ "body": [
+  315,
+  122
+ ],
+ "target": [
+  315,
+  122
+ ],
+ "pivot": [
+  157,
+  122
+ ],
+ "footprint": [
+  326,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-sink-s",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  315,
+  128
+ ],
+ "colors": 95
+}

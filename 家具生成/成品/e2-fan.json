@@ -1,0 +1,26 @@
+{
+ "type": "e2_fan",
+ "body": [
+  141,
+  80
+ ],
+ "target": [
+  140,
+  80
+ ],
+ "pivot": [
+  70,
+  80
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-fan",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  141,
+  80
+ ],
+ "colors": 64
+}

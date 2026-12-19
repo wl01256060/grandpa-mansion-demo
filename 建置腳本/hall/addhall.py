@@ -2,13 +2,14 @@
 # 走廊座標：hall 左上為 (0,0)；入口座標：entry 左上為 (0,0)。（家具：id、中心 x、腳底 y、種類）
 # 2026-12-17 走廊加長成 3168（map/addspread.py SHIFT=512）後重排；門的位置（走廊座標）：
 #   後牆：客廳 64–192、病房 1504–1760、書房 2944–3072；前牆：廚房 992–1184、入口 1440–1824、儲藏室 2080–2272
-hall_floor=[('e-vase',290,52,'e_vase'),('e2-console',520,50,'e2_console'),('e2-cloisonne',760,54,'e2_cloisonne'),('e-screen',1010,46,'e_screen'),
- ('e2-jade',1240,52,'e2_jade'),('e-toad',1420,56,'e_toad'),
- ('e2-lacquer',1900,50,'e2_lacquer'),('e2-ding',2160,56,'e2_ding'),('e2-bench',2420,48,'e2_bench'),('e-demilune',2720,50,'e_demilune'),
- ('e-bonsai',220,244,'e_bonsai'),('e-lilies',560,240,'e_lilies'),('e2-lotus',860,246,'e2_lotus'),('e2-bamboo',1310,240,'e2_bamboo'),
- ('e-moneytree',1950,246,'e_moneytree'),('e-ship',2560,238,'e_ship')]
-# 每件只放一次（2026-12-17 使用者要求走廊不重複擺放）
-hall_wall=[('e2-lantern',380,-120),('e2-crane',520,-96),('e-photo',1900,-90),('e2-mirror',2160,-96),('e-sconce',2420,-120),('e-photowall',2720,-90)]
+# 走廊地上只放少量合理的家具：玄關桌配鏡子、病房門兩側同一款盆栽、長凳配畫、半月桌配畫、走廊兩端底部各一個花瓶；其餘用壁飾（2026-12-19 使用者要求）
+hall_floor=[('e2-console',620,50,'e2_console'),('e-moneytree',1420,52,'e_moneytree'),('e-moneytree',1850,52,'e_moneytree'),
+ ('e2-bench',2380,48,'e2_bench'),('e-demilune',2780,50,'e_demilune'),
+ ('e-vase',60,250,'e_vase'),('e2-cloisonne',3110,250,'e2_cloisonne')]
+# 壁飾每件只放一次；壁燈統一用 e-sconce（可重複）；不掛有人物的照片和畫（2026-12-19 使用者要求）
+hall_wall=[('e2-scroll',320,-70),('e-sconce',520,-120),('e2-mirror',620,-92),('e-sconce',720,-120),('e2-fan',1000,-96),
+ ('e-sconce',1150,-120),('e2-plates',1300,-90),('e2-clock',2000,-72),('e-sconce',2200,-120),('e2-crane',2380,-80),
+ ('e-sconce',2560,-120),('e2-horses',2780,-92)]
 entry_floor=[('e-shoecab',36,200,'e_shoecab'),('e-coat',345,110,'e_coat'),('e-mail',350,236,'e_mail')]
 ids=sorted({f[0] for f in hall_floor+entry_floor}|{w[0] for w in hall_wall}|{'e-door','e-medallion'})
 data={k:base64.b64encode(open(P(k),'rb').read()).decode() for k in ids}

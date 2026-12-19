@@ -1,0 +1,26 @@
+{
+ "type": "b2_painting",
+ "body": [
+  110,
+  68
+ ],
+ "target": [
+  110,
+  68
+ ],
+ "pivot": [
+  55,
+  68
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "b2-painting",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  110,
+  68
+ ],
+ "colors": 68
+}

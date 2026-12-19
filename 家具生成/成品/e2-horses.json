@@ -1,0 +1,26 @@
+{
+ "type": "e2_horses",
+ "body": [
+  212,
+  96
+ ],
+ "target": [
+  212,
+  96
+ ],
+ "pivot": [
+  106,
+  96
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "e2-horses",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  212,
+  96
+ ],
+ "colors": 57
+}
