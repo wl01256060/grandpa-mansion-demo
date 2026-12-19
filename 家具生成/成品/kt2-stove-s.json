@@ -1,0 +1,29 @@
+{
+ "type": "kt2_stove_s",
+ "body": [
+  120,
+  153
+ ],
+ "target": [
+  120,
+  153
+ ],
+ "pivot": [
+  60,
+  153
+ ],
+ "footprint": [
+  138,
+  40
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-stove-s",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  120,
+  159
+ ],
+ "colors": 76
+}

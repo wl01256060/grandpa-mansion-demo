@@ -1,0 +1,26 @@
+{
+ "type": "kt2_intercom_s",
+ "body": [
+  49,
+  85
+ ],
+ "target": [
+  49,
+  85
+ ],
+ "pivot": [
+  24,
+  85
+ ],
+ "footprint": null,
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "kt2-intercom-s",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  49,
+  85
+ ],
+ "colors": 56
+}

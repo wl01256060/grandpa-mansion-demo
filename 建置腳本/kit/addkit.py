@@ -106,7 +106,7 @@ rep('const currentRoom=()=>rooms.find(r=>contains(r,state.player.x,state.player.
 # 地上的家具和搜索點讀 建置腳本/liv/layout2.json；掛牆的在下面 _lvwall（id、中心 x、底邊 y，負的往上）；地毯 _lvrug（中心 x、中心 y）。
 # 任何一件成品還沒有時，整個客廳沿用舊底稿。
 _LV=json.load(open(B+'建置腳本/liv/layout2.json',encoding='utf8'))
-_lvwall=[('lv2-window',265,-50),('lv2-window',775,-50),('lv2-sconce',370,-120),('lv2-sconce',668,-120),('lv2-painting',519,-96),('lv2-award',862,-112)]
+_lvwall=[('lv2-window',265,-50),('lv2-window',775,-50),('lv2-sconce',370,-120),('lv2-sconce',668,-120),('lv2-painting-s',519,-112),('lv2-award',862,-112)]
 _lvrug=('lv2-rug',522,196)
 _lvids=sorted({f[0] for f in _LV['furniture']}|{w[0] for w in _lvwall}|{_lvrug[0]})
 if all(_os.path.exists(P(k)) for k in _lvids):
@@ -132,7 +132,14 @@ rep('  ctx.fillStyle="#0000004d";ctx.beginPath();ctx.ellipse(x,y,22,8,0,0,Math.P
     '  ctx.save();if(fr){ctx.beginPath();ctx.rect(x-90,y-260,180,fr.y+fr.h+CAP-(y-260));ctx.clip();}\n'
     '  ctx.fillStyle="#0000004d";ctx.beginPath();ctx.ellipse(x,y,22,8,0,0,Math.PI*2);ctx.fill();\n  ctx.drawImage(im,x-heroPivot[d],y-im.height);ctx.restore();return;\n  ctx.drawImage(im,x-heroPivot[d]')
 exec(open(B+'建置腳本/kit/addfull.py',encoding='utf8').read())
+exec(open(B+'建置腳本/kit/addjump.py',encoding='utf8').read())
 rep('<title>爺爺還沒死｜客廳 Demo v38</title>','<title>爺爺還沒死｜豪宅 Demo</title>')
 rep('<p>豪宅動線 Demo v38 · 客廳試擺</p>','<p>豪宅動線 Demo</p>')
+# 角色走路速度（px/秒），原本 282；2026-12-19 使用者要求走快一點。走路動畫照移動距離換格，會跟著變快
+rep('s=282*dt/Math.hypot(dx,dy)','s=380*dt/Math.hypot(dx,dy)')
+exec(open(B+'建置腳本/bed/addbedplant.py',encoding='utf8').read())
+exec(open(B+'建置腳本/search/addsearch.py',encoding='utf8').read())
+exec(open(B+'建置腳本/search/addheld.py',encoding='utf8').read())
 exec(open(B+'建置腳本/map/addspread.py',encoding='utf8').read())
+exec(open(B+'建置腳本/ui/addui.py',encoding='utf8').read())
 open(B+'grandpa-mansion-demo.html','w',encoding='utf8').write(s); print('ok')

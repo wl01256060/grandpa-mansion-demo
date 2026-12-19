@@ -1840,10 +1840,10 @@
    ]
   },
   "e2_bench": {
-   "w": 193,
+   "w": 245,
    "h": 84,
    "footprint": [
-    179,
+    227,
     36
    ]
   },
@@ -1908,6 +1908,240 @@
    "footprint": [
     140,
     36
+   ]
+  },
+  "e2_scroll": {
+   "w": 50,
+   "h": 130,
+   "footprint": null
+  },
+  "e2_portrait": {
+   "w": 110,
+   "h": 130,
+   "footprint": null
+  },
+  "e2_clock": {
+   "w": 48,
+   "h": 120,
+   "footprint": null
+  },
+  "e2_plates": {
+   "w": 96,
+   "h": 96,
+   "footprint": null
+  },
+  "e2_fan": {
+   "w": 140,
+   "h": 80,
+   "footprint": null
+  },
+  "e2_horses": {
+   "w": 212,
+   "h": 96,
+   "footprint": null
+  },
+  "b2_smallplant": {
+   "w": 64,
+   "h": 84,
+   "footprint": [
+    50,
+    28
+   ]
+  },
+  "b2_painting": {
+   "w": 110,
+   "h": 68,
+   "footprint": null
+  },
+  "lv2_painting_s": {
+   "w": 140,
+   "h": 80,
+   "footprint": null
+  },
+  "kt2_intercom": {
+   "w": 48,
+   "h": 72,
+   "footprint": null
+  },
+  "lv2_coffee_s": {
+   "w": 222,
+   "h": 79,
+   "footprint": [
+    214,
+    50
+   ]
+  },
+  "lv2_console_s": {
+   "w": 354,
+   "h": 156,
+   "footprint": [
+    326,
+    36
+   ]
+  },
+  "lv2_bench_s": {
+   "w": 91,
+   "h": 73,
+   "footprint": [
+    86,
+    24
+   ]
+  },
+  "lv2_massage_s": {
+   "w": 97,
+   "h": 167,
+   "footprint": [
+    82,
+    60
+   ]
+  },
+  "lv2_gifts_s": {
+   "w": 158,
+   "h": 91,
+   "footprint": [
+    150,
+    40
+   ]
+  },
+  "kt2_stove_s": {
+   "w": 120,
+   "h": 153,
+   "footprint": [
+    138,
+    40
+   ]
+  },
+  "kt2_hutch_s": {
+   "w": 112,
+   "h": 238,
+   "footprint": [
+    120,
+    36
+   ]
+  },
+  "kt2_table_s": {
+   "w": 217,
+   "h": 159,
+   "footprint": [
+    214,
+    70
+   ]
+  },
+  "kt2_baskets_s": {
+   "w": 135,
+   "h": 128,
+   "footprint": [
+    140,
+    40
+   ]
+  },
+  "kt2_intercom_s": {
+   "w": 49,
+   "h": 85,
+   "footprint": null
+  },
+  "lv2_aquarium_s": {
+   "w": 135,
+   "h": 153,
+   "footprint": [
+    132,
+    36
+   ]
+  },
+  "kt2_fridge_s": {
+   "w": 117,
+   "h": 214,
+   "footprint": [
+    126,
+    40
+   ]
+  },
+  "kt2_sink_s": {
+   "w": 315,
+   "h": 122,
+   "footprint": [
+    326,
+    40
+   ]
+  },
+  "lv2_piano_s": {
+   "w": 118,
+   "h": 145,
+   "footprint": [
+    115,
+    40
+   ]
+  },
+  "lv2_sofa_s": {
+   "w": 357,
+   "h": 164,
+   "footprint": [
+    320,
+    60
+   ]
+  },
+  "lv2_armchair_side_s": {
+   "w": 101,
+   "h": 192,
+   "footprint": [
+    80,
+    70
+   ]
+  },
+  "kt2_island_s": {
+   "w": 246,
+   "h": 141,
+   "footprint": [
+    238,
+    70
+   ]
+  },
+  "kt2_crocks_s": {
+   "w": 102,
+   "h": 122,
+   "footprint": [
+    94,
+    40
+   ]
+  },
+  "kt2_watertable_s": {
+   "w": 80,
+   "h": 124,
+   "footprint": [
+    70,
+    30
+   ]
+  },
+  "kt2_bin_s": {
+   "w": 55,
+   "h": 131,
+   "footprint": [
+    50,
+    22
+   ]
+  },
+  "kt2_trolley_s": {
+   "w": 106,
+   "h": 115,
+   "footprint": [
+    116,
+    30
+   ]
+  },
+  "lv2_sidetable_s": {
+   "w": 69,
+   "h": 151,
+   "footprint": [
+    50,
+    30
+   ]
+  },
+  "lv2_mahjong_s": {
+   "w": 237,
+   "h": 219,
+   "footprint": [
+    220,
+    90
    ]
   }
  },

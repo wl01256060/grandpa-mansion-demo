@@ -134,7 +134,8 @@ def isolate(M):
                 comps.append(c)
     if not comps: raise SystemExit('FAIL 找不到物件')
     comps.sort(key=len, reverse=True)
-    if len(comps) > 1 and len(comps[1]) > .15*len(comps[0]): raise SystemExit('FAIL 圖裡不只一件物件，請重生單件')
+    # 搜索後的圖（浮起的枕頭、毛毯、蓋子）本來就是分開的兩塊：設 ASSET_ALLOW_PARTS=1 時不擋
+    if len(comps) > 1 and len(comps[1]) > .15*len(comps[0]) and not __import__('os').environ.get('ASSET_ALLOW_PARTS'): raise SystemExit('FAIL 圖裡不只一件物件，請重生單件')
     pts = [p for c in comps if len(c) > .005*len(comps[0]) for p in c]
     x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts); y0, y1 = min(p[1] for p in pts), max(p[1] for p in pts)
     if x0 < 2 or y0 < 2 or x1 > w-3 or y1 > h-3: raise SystemExit('FAIL 物件被畫面邊緣切到，請重生並留邊')

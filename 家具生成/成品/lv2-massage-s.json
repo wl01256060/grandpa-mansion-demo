@@ -1,0 +1,29 @@
+{
+ "type": "lv2_massage_s",
+ "body": [
+  97,
+  167
+ ],
+ "target": [
+  97,
+  167
+ ],
+ "pivot": [
+  48,
+  167
+ ],
+ "footprint": [
+  82,
+  60
+ ],
+ "head_ratio_before_after": null,
+ "color_error": 0,
+ "id": "lv2-massage-s",
+ "status": "PASS",
+ "warnings": [],
+ "size": [
+  97,
+  173
+ ],
+ "colors": 62
+}
